@@ -2,7 +2,7 @@
  *
  * Il sito è statico su GitHub Pages: non ha un backend suo. Fino a oggi il modulo
  * di contatto postava a uno script server che lì non esiste — nessun contatto è
- * mai arrivato. Adesso i dati vanno alle due rotte pubbliche del backend fid.ai
+ * mai arrivato. Adesso i dati vanno alle due rotte pubbliche del backend FidAI
  * (run 160), via fetch, in JSON:
  *
  *     POST <API_BASE>/survey     le risposte del questionario di validazione
