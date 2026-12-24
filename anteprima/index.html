@@ -3,26 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FidAI — segreteria AI su WhatsApp per studi sanitari</title>
-<meta name="description" content="Per fisioterapisti, psicologi, nutrizionisti, dentisti e medici: prepara le risposte ai pazienti su WhatsApp e gli appuntamenti. In prova, gratis.">
+<title>FidAI: le risposte ai pazienti su WhatsApp, pronte da approvare</title>
+<meta name="description" content="Per fisioterapisti, psicologi, nutrizionisti, dentisti e medici che ai messaggi rispondono da soli. FidAI prepara la risposta su WhatsApp, tu la leggi e la mandi. In prova, gratis.">
 <meta name="robots" content="noindex" data-definitivo="https://fidai.it/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FidAI">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://fidai.it/">
-<meta property="og:title" content="FidAI — segreteria AI su WhatsApp per studi sanitari">
-<meta property="og:description" content="Per fisioterapisti, psicologi, nutrizionisti, dentisti e medici: prepara le risposte ai pazienti su WhatsApp e gli appuntamenti. In prova, gratis.">
+<meta property="og:title" content="Mentre sei con un paziente, gli altri ti scrivono">
+<meta property="og:description" content="FidAI prepara le risposte ai pazienti su WhatsApp guardando la tua agenda. Tu le leggi e le mandi. In prova, gratis.">
 <meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="FidAI. La tua segreteria AI: prepara le risposte, tu le approvi">
+<meta property="og:image:alt" content="FidAI">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<meta name="theme-color" content="#f3f0ea">
-<link rel="preload" href="fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/sito.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -31,143 +30,114 @@
 <header class="testata">
   <div class="fascia">
     <a class="marchio" href="index.html"><img src="images/logo-riga.svg" alt="FidAI, pagina iniziale" width="93" height="30"></a>
-    <nav class="voci" aria-label="Principale"><ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">I tuoi dati</a></li><li><a href="resources/faq.html">Domande frequenti</a></li></ul></nav>
-    <a class="btn" href="lista-attesa.html">Entra nel pilota</a>
-    <details class="menu">
-      <summary aria-label="Menu"><svg class="apri" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="chiudi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
-      <ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">I tuoi dati</a></li><li><a href="resources/faq.html">Domande frequenti</a></li><li><a href="lista-attesa.html">Lista d'attesa del pilota</a></li></ul>
-    </details>
+    <nav aria-label="Principale"><ul class="voci"><li class="larga"><a href="index.html#chi">Chi sono</a></li><li><a href="resources/faq.html">Domande</a></li><li><a href="prezzi.html">Prezzi</a></li></ul></nav>
   </div>
 </header>
 <main id="contenuto">
-<section class="apertura">
+<section class="primo">
   <div class="fascia">
-    <div>
-      <h1><span class="riga"><span class="in-bozza">Prepara le risposte</span> ai pazienti.</span> <span class="riga"><span class="approvato">Tu le approvi.</span></span></h1>
-      <p class="guida">FidAI è la segreteria AI per studi sanitari. Legge i messaggi WhatsApp dei pazienti che scegli tu, scrive la risposta e propone un orario libero dalla tua agenda.</p>
-      <div class="azioni"><a class="btn btn-primary" href="lista-attesa.html">Entra nel pilota gratuito</a><a class="link" href="#come">Come funziona</a></div>
-      <p class="sommesso">Lista d'attesa: un minuto, senza impegno.</p>
-    </div>
-    <div class="prova" role="group" aria-label="Esempio da provare: arriva un messaggio, l'assistente prepara, tu approvi">
-      <p class="prova-nota">Esempio con nomi inventati. Prova ad approvare.</p>
-      <div class="scelte" role="group" aria-label="Scegli un esempio">
-        <button type="button" aria-pressed="true" data-caso="caso-orario">Orario</button>
-        <button type="button" aria-pressed="false" data-caso="caso-vocale">Vocale</button>
-        <button type="button" aria-pressed="false" data-caso="caso-clinica">Domanda clinica</button>
-      </div>
-      <div class="casi">
-        <div class="caso attivo" id="caso-orario">
-          <div class="arrivo"><span class="chi">Maria R., paziente</span><p>Buongiorno, posso venire giovedì dopo le 17?</p></div>
-          <div class="preparata">
-            <p class="stato"><span class="attesa">Bozza pronta, aspetta te</span><span class="fatto"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 4.5"/></svg> Approvata da te, inviata</span></p>
-            <p class="corpo-bozza">Buongiorno Maria, giovedì alle 17:30 c'è posto. Le va bene?</p>
-            <div class="gesti"><button class="btn approva" type="button">Approva e invia</button><button class="btn correggi" type="button">Correggi</button></div>
-          </div>
-          <p class="segnato"><span><strong>Giovedì 17:30 era libero sul tuo Google Calendar.</strong> Se Maria conferma, l'appuntamento lo fissi tu.</span></p>
-        </div>
-        <div class="caso" id="caso-vocale">
-          <div class="arrivo"><span class="chi">Elena M., paziente</span><span class="onda" aria-hidden="true"><i style="height:6px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:22px"></i><i style="height:15px"></i><i style="height:8px"></i><i style="height:17px"></i><i style="height:24px"></i><i style="height:11px"></i><i style="height:16px"></i><i style="height:7px"></i><i style="height:20px"></i><i style="height:13px"></i><i style="height:9px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:6px"></i></span><p>«Buongiorno, venerdì avrei bisogno di spostare la seduta dopo le 18.»</p><span class="chi">Trascritto sul nostro server in Francia</span></div>
-          <div class="preparata">
-            <p class="stato"><span class="attesa">Bozza pronta, aspetta te</span><span class="fatto"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 4.5"/></svg> Approvata da te, inviata</span></p>
-            <p class="corpo-bozza">Buongiorno Elena, venerdì alle 18:15 c'è posto. Le va bene spostarla lì?</p>
-            <div class="gesti"><button class="btn approva" type="button">Approva e invia</button><button class="btn correggi" type="button">Correggi</button></div>
-          </div>
-          <p class="segnato"><span><strong>Venerdì 18:15 era libero sul tuo Google Calendar.</strong> Se Elena conferma, la seduta la sposti tu.</span></p>
-        </div>
-        <div class="caso" id="caso-clinica">
-          <div class="arrivo"><span class="chi">Paolo F., paziente</span><p>Da ieri il ginocchio è gonfio. Posso prendere un antinfiammatorio?</p></div>
-          <div class="tua"><strong>Qui rispondi tu.</strong><p>FidAI non dà pareri clinici e non valuta le urgenze: è istruita a preparare solo un rinvio a te. Può sbagliare, quindi controlla le conversazioni ogni giorno.</p></div>
-        </div>
-      </div>
-      <p class="solo-lettori" role="status"></p>
-      <ul class="legenda"><li>Bozza, aspetta te</li><li>Approvato da te</li></ul>
-    </div>
-    <p class="mestieri">Per fisioterapisti, psicologi, nutrizionisti, dentisti, medici, logopedisti, osteopati, ostetriche e podologi.</p>
-  </div>
-</section>
-
-<section class="sezione chiara" id="come" aria-labelledby="come-t">
-  <div class="fascia gesto">
-    <div>
-      <h2 id="come-t">Tre passaggi. L'ultimo è tuo.</h2>
-      <ol class="filo">
-        <li><h3>Arriva il messaggio</h3><p>Un paziente scrive o manda un vocale. Il numero resta il tuo, e anche l'app che usi. L'assistente legge solo i pazienti che hai ammesso e che hanno dato il consenso.</p></li>
-        <li><h3>L'assistente prepara</h3><p>Tiene conto degli orari, dei servizi e delle abitudini che hai impostato. Guarda gli impegni su Google Calendar e scrive la bozza.</p></li>
-        <li><h3>Tu approvi</h3><p>Leggi, correggi se serve e mandi con un tocco. L'assistente può sbagliare: per questo l'ultima parola è tua.</p></li>
-      </ol>
-      <p class="da-soli">Promemoria e richiesta di consenso partono da soli. Le risposte automatiche esistono, ma le accendi tu, se vuoi.</p>
-    </div>
-    <figure class="schermata">
-      <img src="images/app-bozza.webp" width="780" height="1688" loading="lazy" decoding="async" alt="Una conversazione nell'app: sotto ai messaggi c'è una bozza da approvare, con il pulsante per scartarla">
-      <figcaption>Una schermata dell'app, con dati inventati.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="sezione" aria-label="Che cosa fa e che cosa non fa">
-  <div class="fascia patti">
-    <div class="fa">
-      <h2>Che cosa fa</h2>
-      <ul>
-        <li>Prepara le risposte ai messaggi su WhatsApp.</li>
-        <li>Trascrive i vocali.</li>
-        <li>Propone orari liberi guardando il tuo Google Calendar.</li>
-        <li>Aggiunge, sposta o cancella un appuntamento quando glielo chiedi tu.</li>
-        <li>Manda i promemoria.</li>
-      </ul>
-    </div>
-    <div class="non-fa">
-      <h2>Che cosa non fa</h2>
-      <ul>
-        <li>Non dà pareri clinici.</li>
-        <li>Non valuta le urgenze: per quelle i pazienti devono telefonare a te o al 112.</li>
-        <li>L'intelligenza artificiale non legge i messaggi prima del consenso del paziente.</li>
-        <li>Non si finge una persona: al primo messaggio dice che è un assistente IA.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sezione dati" id="dati" aria-labelledby="dati-t">
-  <div class="fascia">
-    <h2 id="dati-t">Dove passano i messaggi dei tuoi pazienti</h2>
-    <p class="guida">È la prima domanda, ed è giusta. Ecco come funziona oggi, durante il pilota.</p>
-    <ol class="tappe">
-      <li><h3><span class="quando">Qui restano</span>Francia</h3><p>I messaggi si conservano sul nostro server. Anche i vocali si trascrivono lì: l'audio non va a servizi esterni.</p></li>
-      <li><h3><span class="quando">Qui passa il testo</span>Stati Uniti</h3><p>Per scrivere le risposte, oggi il testo passa da fornitori negli Stati Uniti.</p></li>
-      <li><h3><span class="quando">Qui vogliamo arrivare</span>Europa</h3><p>Lavoriamo per passare a un fornitore che elabora il testo in Europa.</p></li>
-    </ol>
-    <p class="guida">Noi non usiamo le conversazioni per addestrare modelli.</p>
-    <div class="azioni"><a class="link" href="resources/partner.html">Chi sono i fornitori</a><a class="link" href="legal/informativa-privacy.html">Informativa sulla privacy</a></div>
-  </div>
-</section>
-
-<section class="sezione" aria-labelledby="chi-t">
-  <div class="fascia">
-    <div class="persona">
-      <img src="images/luca.jpg" alt="Luca Bertaggia" width="112" height="112" loading="lazy" decoding="async">
+    <h1>Mentre sei con un paziente, gli altri ti scrivono.</h1>
+    <div class="primo-sotto">
       <div>
-        <h2 id="chi-t">Chi c'è dietro</h2>
-        <p class="guida">Sono Luca Bertaggia: costruisco FidAI a Torino con un socio tecnico. Se vuoi parlarne prima, bastano 15 minuti in videochiamata: mi racconti come lavori, ti mostro a che punto siamo.</p>
-        <div class="azioni"><a class="link" href="https://calendar.app.google/BSCFrTZiFVUPNc6TA" target="_blank" rel="noopener" data-booking-link>Prenota la videochiamata</a><a class="link" href="questionario.html">Oppure rispondi a 16 domande</a></div>
+        <p class="guida">FidAI legge su WhatsApp i messaggi dei pazienti che scegli tu, guarda la tua agenda e ti prepara la risposta. Appena hai un minuto la leggi, la sistemi se serve e la mandi.</p>
+        <p class="guida">È un'intelligenza artificiale e a volte sbaglia. Per questo la risposta la leggi tu, prima che parta.</p>
+        <p class="azioni"><a class="btn btn-primary" href="lista-attesa.html">Voglio provarla</a></p>
+        <p class="sommesso">Durante la prova è gratis. Siamo all'inizio: partiamo con pochi studi e li seguiamo uno per uno.</p>
+      </div>
+      <div class="firma">
+        <img src="images/luca.jpg" alt="Luca Bertaggia" width="80" height="80" decoding="async">
+        <p>Sono Luca, FidAI la costruisco a Torino con un socio tecnico. Se vuoi vederla prima di decidere, <a href="https://calendar.app.google/BSCFrTZiFVUPNc6TA" target="_blank" rel="noopener" data-booking-link>prenota un quarto d'ora in videochiamata</a>.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="chiusura" aria-labelledby="pilota-t">
+<section class="agenda" id="come" aria-labelledby="giorno">
   <div class="fascia">
-    <h2 id="pilota-t">Lavora per te, ma solo con la <span class="approvato">tua approvazione</span>.</h2>
-    <p class="guida">Il pilota è gratuito e parte con pochi professionisti sanitari, seguiti uno per uno. Lascia i tuoi contatti: ti scriviamo quando c'è un posto.</p>
-    <div class="azioni"><a class="btn btn-primary" href="lista-attesa.html">Entra nel pilota gratuito</a><a class="link" href="resources/faq.html#faqCosto">Quanto costa dopo?</a></div>
+    <div class="data">
+      <p class="numero" aria-hidden="true">14</p>
+      <div><h2 id="giorno">giovedì<span class="solo-lettori"> 14 gennaio, una giornata di esempio</span></h2><p class="mese">gennaio, S. Felice</p></div>
+      <p class="conto">settimana 2<br>14-351</p>
+    </div>
+    <p class="sommesso">Una giornata in uno studio di fisioterapia. Nomi, orari e messaggi sono inventati.</p>
+    <div class="giornata">
+      <ol class="ore">
+        <li class="seduta"><time>9:00</time><p>Ferrero, spalla</p></li>
+        <li class="scritto"><time>9:20</time>
+          <div>
+            <p><strong>Maria R.</strong> ti scrive: «Buongiorno, posso venire domani dopo le 17?»</p>
+            <p>FidAI guarda l'agenda: domani alle 17:30 c'è un buco. Quando finisci con Ferrero trovi la risposta già scritta.</p>
+            <div class="bozza">
+              <p class="corpo-bozza">Buongiorno Maria, domani alle 17:30 c'è posto. Le va bene?</p>
+              <div class="gesti"><button class="btn btn-primary approva" type="button">Approva e invia</button><button class="correggi" type="button">Correggi</button><span class="prova-nota">Prova pure: qui non parte niente.</span></div>
+              <p class="partita" tabindex="-1" data-testo="Inviata. Se Maria conferma, l'appuntamento lo segni tu."></p>
+            </div>
+          </div>
+        </li>
+        <li class="seduta"><time>10:00</time><p>Gallo, ginocchio</p></li>
+        <li class="seduta"><time>11:00</time><p>Conti, prima valutazione</p></li>
+        <li class="scritto"><time>11:35</time>
+          <div>
+            <p><strong>Elena M.</strong> manda un vocale. Lo trovi già trascritto: «Lunedì avrei bisogno di spostare la seduta, esco dal lavoro alle 18.»</p>
+            <p>La bozza propone lunedì alle 18:15. A te va meglio alle 18:30: correggi l'ora e la mandi.</p>
+          </div>
+        </li>
+        <li class="seduta"><time>13:00</time><p>pranzo</p></li>
+        <li class="seduta"><time>15:00</time><p>Marino, schiena</p></li>
+        <li class="scritto"><time>15:10</time>
+          <div>
+            <p><strong>Paolo F.</strong> ti scrive: «Da ieri il ginocchio è gonfio. Posso prendere un antinfiammatorio?»</p>
+            <p>Qui FidAI non dà consigli. Prepara due righe per dirgli che lo senti tu, e alla prima pausa lo chiami. Non sa riconoscere un'urgenza: per quelle i pazienti devono telefonare a te o al 112.</p>
+          </div>
+        </li>
+        <li class="seduta"><time>16:00</time><p>Bruno, caviglia</p></li>
+        <li class="scritto"><time>19:00</time>
+          <div>
+            <p>Chiudi lo studio. I promemoria per gli appuntamenti di domani sono partiti da soli, e così la richiesta di consenso a una paziente nuova che hai ammesso stamattina.</p>
+            <p>Le risposte no, quelle le hai lette tutte. Se un giorno vorrai che partano da sole potrai deciderlo, anche per una sola conversazione.</p>
+          </div>
+        </li>
+      </ol>
+      <figure class="schermata">
+        <img src="images/app-bozza.webp" width="780" height="1688" loading="lazy" decoding="async" alt="Una conversazione nell'app: sotto ai messaggi c'è una bozza da approvare, con il pulsante per scartarla">
+        <figcaption>Sul telefono la bozza la vedi così. Anche qui i dati sono inventati.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="domande" aria-labelledby="domande-t">
+  <div class="fascia">
+    <h2 id="domande-t">Quello che mi chiederesti al telefono</h2>
+    <dl>
+      <div><dt>Devo cambiare numero?</dt><dd>No. Tieni il tuo numero e la tua app di sempre.</dd></div>
+      <div><dt>Legge tutto quello che mi arriva?</dt><dd>No, solo i pazienti che ammetti tu e che hanno dato il consenso. Prima del consenso l'intelligenza artificiale non legge niente. Se un paziente preferisce di no, gli rispondi tu come hai sempre fatto.</dd></div>
+      <div><dt>I pazienti lo sanno?</dt><dd>Sì. Al loro primo messaggio FidAI dice che è un assistente IA e chiede di leggere l'informativa.</dd></div>
+      <div id="dati"><dt>Dove finiscono i messaggi?</dt><dd>Si conservano sul nostro server in Francia, e lì si trascrivono anche i vocali. Per scrivere le risposte, però, oggi il testo passa da fornitori negli Stati Uniti. Lavoriamo per passare a uno che lo elabora in Europa prima dell'apertura. Noi non usiamo le conversazioni per addestrare modelli. Ci sono <a href="resources/partner.html">l'elenco dei fornitori</a> e <a href="legal/informativa-privacy.html">l'informativa sulla privacy</a>.</dd></div>
+      <div><dt>E se sbaglia?</dt><dd>Può succedere, ed è il motivo per cui leggi tu prima di mandare. Durante la prova dai un'occhiata alle conversazioni ogni giorno.</dd></div>
+      <div><dt>Quanto costa?</dt><dd>Adesso niente. Al lancio costerà 29&nbsp;€ al mese, e per i primi dieci clienti il prezzo resta bloccato. Chi partecipa alla prova non passa a pagamento da solo: te lo chiediamo prima. <a href="prezzi.html">Tutto sui prezzi</a></dd></div>
+      <div><dt>Va bene per il mio lavoro?</dt><dd>È pensata per chi cura le persone e ai messaggi risponde da solo: fisioterapisti, psicologi, nutrizionisti, dentisti, medici, logopedisti, osteopati, ostetriche e podologi.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="chi" id="chi" aria-labelledby="chi-t">
+  <div class="fascia">
+    <h2 id="chi-t">Chi sono</h2>
+    <p class="guida">Mi chiamo Luca Bertaggia. Lavoro all'Università di Torino, dove con l'intelligenza artificiale automatizzo i lavori che si ripetono a mano. FidAI nasce dalla stessa idea, per chi ha uno studio e nessuno che risponda ai messaggi al posto suo.</p>
+    <p class="guida">È un progetto piccolo e ancora in prova. Se qualcosa non ti torna scrivimi, <a href="mailto:info@fidai.it">info@fidai.it</a>.</p>
+    <ul class="strade">
+      <li><strong>Vuoi provarla?</strong> <a href="lista-attesa.html">Lasciami i tuoi contatti</a>: ci vuole un minuto, ti scrivo quando c'è un posto.</li>
+      <li><strong>Vuoi vederla prima?</strong> <a href="https://calendar.app.google/BSCFrTZiFVUPNc6TA" target="_blank" rel="noopener" data-booking-link>Prenota la videochiamata</a>: mi racconti come lavori, ti mostro a che punto siamo.</li>
+      <li><strong>Hai solo tre minuti?</strong> <a href="questionario.html">Rispondi a 16 domande</a> su come usi WhatsApp per lavoro. Puoi restare anonimo.</li>
+    </ul>
   </div>
 </section>
 </main>
 <footer class="piede">
   <div class="fascia">
     <div>
-      <p>La segreteria AI per studi sanitari, in costruzione con voi.</p>
-      <p>Torino, Italia. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
+      <p>FidAI, Torino. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
       <p>&copy; <span data-anno>2026</span> FidAI, progetto in fase di validazione. Tutti i diritti riservati.</p>
     </div>
     <nav aria-label="Altre pagine"><ul><li><a href="lista-attesa.html">Lista d'attesa</a></li><li><a href="questionario.html">Questionario</a></li><li><a href="resources/partner.html">Fornitori</a></li><li><a href="legal/termini-di-servizio.html">Termini di Servizio</a></li><li><a href="legal/informativa-privacy.html">Informativa sulla Privacy</a></li><li><a href="legal/dpa.html">Trattamento dei Dati</a></li></ul></nav>
