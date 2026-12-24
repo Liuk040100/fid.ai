@@ -187,7 +187,7 @@ a:hover { color: var(--blu-scuro); text-decoration-thickness: 2px; }
 /* Funzioni, limiti e tutele */
 .patti { display: grid; gap: 48px; }
 .patti dl { margin-top: 24px; }
-.patti dl > div { display: grid; grid-template-columns: 8.25rem minmax(0, 1fr); gap: 4px 16px; padding-block: 16px; border-top: 1px solid var(--riga); }
+.patti dl > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 4px 16px; padding-block: 16px; border-top: 1px solid var(--riga); }
 .patti dl > div:last-child { border-bottom: 1px solid var(--riga); }
 .patti dt { font-weight: 600; }
 
@@ -370,6 +370,7 @@ details.voce:last-of-type, details.legal-section:last-of-type { border-bottom: 1
   .gesto { grid-template-columns: minmax(0, 1fr) 320px; gap: 80px; align-items: center; }
   .passo-ora { display: none; }
   .patti { gap: 72px; }
+  .patti dl > div { grid-template-columns: 8.25rem minmax(0, 1fr); }
   .tappe { grid-template-columns: repeat(3, 1fr); }
   .tappe li { padding: 40px 32px 0 0; }
   .tappe li::before { left: 0; right: 0; top: 7px; bottom: auto; border-left: 0; border-top: 2px solid var(--carta); }
