@@ -4,25 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FidAI, assistente IA per la segreteria degli studi sanitari</title>
-<meta name="description" content="Per chi esercita una professione sanitaria: FidAI prepara le risposte ai messaggi WhatsApp e propone gli appuntamenti. Prova gratuita.">
+<meta name="description" content="Per chi esercita una professione sanitaria: FidAI prepara le risposte ai messaggi WhatsApp, trascrive i vocali e propone gli appuntamenti. Prova gratuita.">
 <meta name="robots" content="noindex" data-definitivo="https://fidai.it/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FidAI">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://fidai.it/">
 <meta property="og:title" content="FidAI, assistente IA per la segreteria degli studi sanitari">
-<meta property="og:description" content="Per chi esercita una professione sanitaria: FidAI prepara le risposte ai messaggi WhatsApp e propone gli appuntamenti. Prova gratuita.">
-<meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
+<meta property="og:description" content="Per chi esercita una professione sanitaria: FidAI prepara le risposte ai messaggi WhatsApp, trascrive i vocali e propone gli appuntamenti. Prova gratuita.">
+<meta property="og:image" content="https://fidai.it/anteprima/images/anteprima-social.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="FidAI. La tua segreteria AI: prepara le risposte, tu le approvi">
+<meta property="og:image:alt" content="fid.ai. La tua segreteria IA: prepara le risposte, tu le approvi">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <meta name="theme-color" content="#f3f0ea">
 <link rel="preload" href="fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/sito.css?v=20261224-5">
+<link rel="stylesheet" href="css/sito.css?v=20261224-6">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -30,11 +30,11 @@
 <header class="testata">
   <div class="fascia">
     <a class="marchio" href="index.html"><img src="images/logo.png" alt="FidAI, pagina iniziale" width="74" height="56"></a>
-    <nav class="voci" aria-label="Principale"><ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">Dati e privacy</a></li><li><a href="resources/faq.html">Domande frequenti</a></li></ul></nav>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">Dati e privacy</a></li><li><a href="resources/faq.html">FAQ</a></li></ul></nav>
     <a class="btn" href="lista-attesa.html">Prova gratuita</a>
     <details class="menu">
       <summary aria-label="Menu"><svg class="apri" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="chiudi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
-      <ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">Dati e privacy</a></li><li><a href="resources/faq.html">Domande frequenti</a></li><li><a href="lista-attesa.html">Richiedi la prova gratuita</a></li></ul>
+      <ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">Dati e privacy</a></li><li><a href="resources/faq.html">FAQ</a></li><li><a href="lista-attesa.html">Richiedi la prova gratuita</a></li></ul>
     </details>
   </div>
 </header>
@@ -43,17 +43,26 @@
   <div class="fascia">
     <div>
       <h1><span class="riga">Un assistente IA</span> <span class="riga">per la segreteria</span> <span class="riga"><span class="approvato">del tuo studio</span></span></h1>
-      <p class="guida">FidAI legge i messaggi WhatsApp delle persone che scegli tu, prepara una bozza di risposta e propone un orario libero dalla tua agenda. Tu controlli la bozza, la correggi se serve e la invii.</p>
+      <p class="guida">FidAI legge i messaggi WhatsApp delle persone che scegli tu, trascrive i vocali e prepara le risposte: servizi, costi, orari, appuntamenti e altre domande pratiche. Tu controlli la bozza, se serve la correggi e la invii.</p>
       <div class="azioni"><a class="btn btn-primary" href="lista-attesa.html">Richiedi la prova gratuita</a><a class="link" href="#come">Come funziona</a></div>
     </div>
     <div class="prova" role="group" aria-label="Esempio: arriva un messaggio, l'assistente prepara la bozza, tu la approvi">
       <div class="scelte" role="group" aria-label="Scegli un esempio">
-        <button type="button" aria-pressed="true" data-caso="caso-orario">Appuntamento</button>
-        <button type="button" aria-pressed="false" data-caso="caso-vocale">Vocale</button>
+        <button type="button" aria-pressed="true" data-caso="caso-vocale">Vocale</button>
+        <button type="button" aria-pressed="false" data-caso="caso-orario">Appuntamento</button>
         <button type="button" aria-pressed="false" data-caso="caso-clinica">Domanda clinica</button>
       </div>
       <div class="casi">
-        <div class="caso attivo" id="caso-orario">
+        <div class="caso attivo" id="caso-vocale">
+          <div class="arrivo"><span class="chi">Elena M., paziente</span><span class="onda" aria-hidden="true"><i style="height:6px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:22px"></i><i style="height:15px"></i><i style="height:8px"></i><i style="height:17px"></i><i style="height:24px"></i><i style="height:11px"></i><i style="height:16px"></i><i style="height:7px"></i><i style="height:20px"></i><i style="height:13px"></i><i style="height:9px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:6px"></i></span><p>«Buongiorno, per la prima visita devo portare qualcosa? Si può pagare con la carta?»</p></div>
+          <div class="preparata">
+            <p class="stato"><span class="attesa">Bozza da approvare</span><span class="fatto"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 4.5"/></svg> Approvata e inviata</span></p>
+            <p class="corpo-bozza">Buongiorno Elena, porti un documento e gli eventuali esami già fatti. Sì, si può pagare con la carta.</p>
+            <div class="gesti"><button class="btn approva" type="button">Approva e invia</button><button class="btn correggi" type="button">Correggi</button></div>
+          </div>
+          <p class="segnato"><span><strong>La risposta usa le informazioni che hai inserito tu.</strong> Se manca qualcosa, lo aggiungi alla bozza.</span></p>
+        </div>
+        <div class="caso" id="caso-orario">
           <div class="arrivo"><span class="chi">Maria R., paziente</span><p>Buongiorno, vorrei prenotare una seduta. È&nbsp;possibile giovedì dopo le 17?</p></div>
           <div class="preparata">
             <p class="stato"><span class="attesa">Bozza da approvare</span><span class="fatto"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 4.5"/></svg> Approvata e inviata</span></p>
@@ -62,18 +71,9 @@
           </div>
           <p class="segnato"><span><strong>Giovedì 17:30 è libero sul tuo Google Calendar.</strong> Se Maria conferma, fissi tu l'appuntamento.</span></p>
         </div>
-        <div class="caso" id="caso-vocale">
-          <div class="arrivo"><span class="chi">Elena M., paziente</span><span class="onda" aria-hidden="true"><i style="height:6px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:22px"></i><i style="height:15px"></i><i style="height:8px"></i><i style="height:17px"></i><i style="height:24px"></i><i style="height:11px"></i><i style="height:16px"></i><i style="height:7px"></i><i style="height:20px"></i><i style="height:13px"></i><i style="height:9px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:6px"></i></span><p>«Buongiorno, venerdì avrei bisogno di spostare la seduta dopo le 18.»</p></div>
-          <div class="preparata">
-            <p class="stato"><span class="attesa">Bozza da approvare</span><span class="fatto"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 4.5"/></svg> Approvata e inviata</span></p>
-            <p class="corpo-bozza">Buongiorno Elena, venerdì possiamo spostare la seduta alle 18:15. Le va bene?</p>
-            <div class="gesti"><button class="btn approva" type="button">Approva e invia</button><button class="btn correggi" type="button">Correggi</button></div>
-          </div>
-          <p class="segnato"><span><strong>Venerdì 18:15 è libero sul tuo Google Calendar.</strong> Se Elena conferma, sposti tu la seduta.</span></p>
-        </div>
         <div class="caso" id="caso-clinica">
           <div class="arrivo"><span class="chi">Paolo F., paziente</span><p>Da ieri il ginocchio è gonfio. Posso prendere un antinfiammatorio?</p></div>
-          <div class="tua"><strong>La risposta spetta a te.</strong><p>FidAI non dà pareri clinici e non valuta le urgenze: ha istruzioni di rimandare a te queste domande. Può sbagliare, quindi controlla le conversazioni ogni giorno.</p></div>
+          <div class="tua"><strong>La risposta non è di competenza dell'assistente, quindi avvisa te e prepara un messaggio per il paziente.</strong><p>FidAI non dà pareri clinici e non valuta le urgenze: ha istruzioni specifiche di rimandare a te queste domande.</p></div>
         </div>
       </div>
       <p class="solo-lettori" role="status"></p>
@@ -87,9 +87,9 @@
     <div>
       <h2 id="come-t">Come funziona</h2>
       <ol class="filo">
-        <li><h3>Arriva un messaggio</h3><p>Il messaggio o il vocale arriva sul tuo numero WhatsApp, nell'app che usi già. L'assistente legge solo i messaggi di chi hai ammesso e ha dato il consenso.</p></li>
-        <li><h3>L'assistente prepara una bozza</h3><p>Tiene conto degli orari, dei servizi e delle indicazioni che hai impostato, e controlla gli impegni su Google Calendar.</p></li>
-        <li><h3>Tu la controlli e la invii</h3><p>Leggi la bozza, la correggi se serve e la invii. L'assistente può sbagliare: la verifica spetta a te.</p></li>
+        <li><h3>Arriva un messaggio</h3><p>Il messaggio o il vocale arriva sul tuo numero WhatsApp. L'assistente collegato legge solo i messaggi di chi hai ammesso e ha dato il consenso.</p></li>
+        <li><h3>L'assistente prepara una bozza</h3><p>Tiene conto degli orari, dei servizi e delle indicazioni che hai impostato e controlla anche gli impegni sul tuo calendario.</p></li>
+        <li><h3>Tu la controlli e la invii</h3><p>Leggi la bozza, se serve la correggi e la invii. Ricorda: l'assistente può sbagliare, quindi verifica sempre.</p></li>
       </ol>
       <p class="da-soli">I promemoria e la richiesta di consenso partono in automatico. Anche le risposte possono essere automatiche, se scegli di attivarle.</p>
     </div>
@@ -117,9 +117,12 @@
     <div>
       <h2>Funzioni</h2>
       <dl>
-        <div><dt>Risposte</dt><dd>Prepara la bozza di risposta ai messaggi WhatsApp.</dd></div>
+        <div><dt>Risposte</dt><dd>Prepara la bozza di risposta ai messaggi WhatsApp: servizi, costi, orari e altre domande pratiche.</dd></div>
         <div><dt>Vocali</dt><dd>Trasforma i messaggi vocali in testo.</dd></div>
-        <div><dt>Agenda</dt><dd>Propone orari liberi da Google Calendar. Su tua richiesta aggiunge, sposta o cancella gli appuntamenti.</dd></div>
+        <div><dt>Avvisi</dt><dd>Ti segnala le bozze da approvare e chi chiede di parlare con te.</dd></div>
+        <div><dt>Documenti</dt><dd>Raccoglie i file ricevuti su WhatsApp, divisi per paziente.</dd></div>
+        <div><dt>Riepiloghi</dt><dd>Dall'app puoi chiedergli quali conversazioni sono da seguire e quali appuntamenti hai.</dd></div>
+        <div><dt>Agenda</dt><dd>Propone orari liberi dal tuo calendario. Su tua richiesta aggiunge, sposta o cancella gli appuntamenti.</dd></div>
         <div><dt>Promemoria</dt><dd>Invia un messaggio prima dell'appuntamento.</dd></div>
       </dl>
     </div>
@@ -180,7 +183,7 @@
     <nav aria-label="Altre pagine"><ul><li><a href="lista-attesa.html">Lista d'attesa</a></li><li><a href="questionario.html">Questionario</a></li><li><a href="resources/partner.html">Fornitori</a></li><li><a href="legal/termini-di-servizio.html">Termini di Servizio</a></li><li><a href="legal/informativa-privacy.html">Informativa sulla Privacy</a></li><li><a href="legal/dpa.html">Trattamento dei Dati</a></li></ul></nav>
   </div>
 </footer>
-<script src="js/config.js?v=20261224-5"></script>
-<script src="js/sito.js?v=20261224-5"></script>
+<script src="js/config.js?v=20261224-6"></script>
+<script src="js/sito.js?v=20261224-6"></script>
 </body>
 </html>
