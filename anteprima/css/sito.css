@@ -118,9 +118,9 @@ a:hover { color: var(--blu-scuro); text-decoration-thickness: 2px; }
 .gesti .approva { background: var(--verde); border-color: var(--verde); color: var(--foglio); }
 .gesti .approva:hover { background: #175238; border-color: #175238; color: var(--foglio); }
 .gesti .correggi { border-color: transparent; }
-.segnato { padding: 6px 14px; border-left: 4px dashed var(--blu); font-size: 1rem; line-height: 1.4; transition: background-color .3s, border-color .3s; }
+.segnato { padding: 6px 14px; border-left: 4px solid var(--riga); font-size: 1rem; line-height: 1.4; transition: background-color .3s, border-color .3s; }
 .segnato strong { display: block; }
-.preparata.inviata + .segnato { border-left: 4px solid var(--verde); background: var(--verde-tenue); }
+.preparata.inviata + .segnato { border-color: var(--verde); background: var(--verde-tenue); }
 .tua { align-self: flex-end; width: 94%; padding: 14px; border: 2px solid var(--inchiostro); border-radius: 16px 4px 16px 16px; }
 .tua strong { display: block; margin-bottom: 4px; }
 
@@ -214,7 +214,7 @@ a:hover { color: var(--blu-scuro); text-decoration-thickness: 2px; }
 .persona .guida { margin-top: 12px; }
 .persona .azioni { margin-top: 16px; }
 .chiusura { padding-block: var(--aria); border-top: 1px solid var(--riga); }
-.chiusura h2 { font-size: clamp(2rem, 1.35rem + 2.8vw, 3.5rem); line-height: 1.24; max-width: 14em; }
+.chiusura h2 { font-size: clamp(2rem, 1.35rem + 2.8vw, 3.5rem); line-height: 1.24; }
 .chiusura .guida { margin-top: 24px; max-width: 36em; }
 .chiusura .azioni { margin-top: 28px; }
 
