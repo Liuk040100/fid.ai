@@ -1,197 +1,80 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Domande frequenti — FidAI</title>
-    <meta name="description" content="Che cosa fa FidAI per uno studio sanitario, che cosa non fa, quanto costa e dove passano i dati dei pazienti.">
-    <link rel="canonical" href="https://fidai.it/resources/faq.html">
-
-    <!-- Anteprima quando la pagina viene condivisa (WhatsApp, LinkedIn, X…).
-         Immagine fatta apposta, 1200×630: logo e titolo della home (giro 24). -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="FidAI">
-    <meta property="og:locale" content="it_IT">
-    <meta property="og:url" content="https://fidai.it/resources/faq.html">
-    <meta property="og:title" content="Domande frequenti — FidAI">
-    <meta property="og:description" content="Che cosa fa FidAI per uno studio sanitario, che cosa non fa, quanto costa e dove passano i dati dei pazienti.">
-    <meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="FidAI — La tua segreteria AI: lavora per te, ma solo con la tua approvazione">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Domande frequenti — FidAI">
-    <meta name="twitter:description" content="Che cosa fa FidAI per uno studio sanitario, che cosa non fa, quanto costa e dove passano i dati dei pazienti.">
-    <meta name="twitter:image" content="https://fidai.it/images/anteprima-social.png">
-    <link rel="icon" href="../images/favicon.png" type="image/png">
-    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
-    <meta name="theme-color" content="#F3F0EA" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#141920" media="(prefers-color-scheme: dark)">
-
-
-    <!-- Caratteri: Sora per i titoli e JetBrains Mono per etichette, numeri e
-         comandi, ospitati qui in fonts/ e dichiarati in css/style.css: nessuna
-         richiesta a Google o ad altri. Il corpo del testo usa il carattere di sistema. -->
-    <link rel="preload" href="../fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-
-    <!-- Foglio di stile unico: nessuna libreria esterna, nessun tracker. -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Il tema si decide PRIMA del disegno, altrimenti si vede il lampo chiaro:
-         vince la scelta salvata, altrimenti la preferenza del sistema. -->
-    <script>
-      (function () {
-        try {
-          var t = localStorage.getItem('fidai:theme');
-          if (t !== 'dark' && t !== 'light') {
-            t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          }
-          document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-        /* Comparsa allo scorrimento: la classe la mette JavaScript, e solo se
-           il browser sa osservare lo scorrimento e non e' stato chiesto meno
-           movimento. Senza di essa nulla e' nascosto: la pagina si legge
-           intera anche con JavaScript spento. */
-        try {
-          if ('IntersectionObserver' in window
-              && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            document.documentElement.classList.add('rv');
-          }
-        } catch (e) { /* niente */ }
-      })();
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domande frequenti — FidAI</title>
+<meta name="description" content="Che cosa fa FidAI per uno studio sanitario, che cosa non fa, quanto costa e dove passano i dati dei pazienti.">
+<link rel="canonical" href="https://fidai.it/resources/faq.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FidAI">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://fidai.it/resources/faq.html">
+<meta property="og:title" content="Domande frequenti — FidAI">
+<meta property="og:description" content="Che cosa fa FidAI per uno studio sanitario, che cosa non fa, quanto costa e dove passano i dati dei pazienti.">
+<meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="fid.ai. La tua segreteria IA: prepara le risposte, tu le approvi">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="theme-color" content="#f3f0ea">
+<link rel="preload" href="../fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/sito.css?v=20261224-8">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <div class="fascia">
+    <a class="marchio" href="../index.html"><img src="../images/logo.png" alt="FidAI, pagina iniziale" width="74" height="56"></a>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="../index.html#come">Come funziona</a></li><li><a href="../index.html#dati">Dati e privacy</a></li><li><a href="../resources/faq.html" aria-current="page">FAQ</a></li></ul></nav>
+    <a class="btn" href="../lista-attesa.html">Prova gratuita</a>
+    <details class="menu">
+      <summary aria-label="Menu"><svg class="apri" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="chiudi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
+      <ul><li><a href="../index.html#come">Come funziona</a></li><li><a href="../index.html#dati">Dati e privacy</a></li><li><a href="../resources/faq.html" aria-current="page">FAQ</a></li><li><a href="../lista-attesa.html">Richiedi la prova gratuita</a></li></ul>
+    </details>
+  </div>
+</header>
+<main id="contenuto">
+<section class="pagina">
+  <div class="fascia"><div class="colonna">
+    <h1>Domande frequenti</h1>
+    <p class="guida">Che cosa fa FidAI per uno studio sanitario, che cosa non fa, quanto costa e dove passano i dati dei pazienti.</p>
+    <section class="gruppo"><h2>Come funziona</h2>
+<details class="voce" id="collapseOne"><summary><h3>FidAI risponde da sola o decido io cosa inviare?</h3></summary><div><p>All'inizio l'assistente prepara una bozza e attende la tua approvazione: la leggi, la correggi se serve e la invii. Se preferisci, puoi attivare le risposte automatiche, anche solo per una conversazione o in certi orari. I promemoria e la richiesta di consenso partono in automatico.</p></div></details>
+<details class="voce" id="collapseTwo"><summary><h3>Devo cambiare il mio numero di WhatsApp o usare un'app diversa?</h3></summary><div><p>No: continui a usare il tuo numero e la tua app.</p></div></details>
+<details class="voce" id="collapseThree"><summary><h3>Come funziona il collegamento con Google Calendar?</h3></summary><div><p>Il collegamento avviene tramite il login sicuro e autorizzato di Google (OAuth). FidAI legge gli eventi del calendario che scegli (titolo, orario, luogo, note), per proporre orari liberi, e aggiunge, sposta o cancella gli appuntamenti. Non accede alla posta, ai contatti o ai file del tuo account Google. Puoi scollegarlo quando vuoi.</p></div></details>
+<details class="voce" id="collapseSix"><summary><h3>Supportate anche altri canali social oltre a WhatsApp?</h3></summary><div><p>No. Oggi FidAI risponde solo su WhatsApp.</p></div></details>
+</section>
+<section class="gruppo"><h2>Pazienti e dati</h2>
+<details class="voce" id="faqClienti"><summary><h3>I miei pazienti sapranno che risponde un assistente?</h3></summary><div><p>Sì. Decidi tu quali pazienti ammettere. Al loro primo messaggio l'assistente dichiara di essere un assistente IA e chiede di leggere l'informativa e di dare il consenso. Prima del consenso l'assistente IA non legge i messaggi. A chi non dà il consenso rispondi tu.</p></div></details>
+<details class="voce" id="collapseFour"><summary><h3>Dove vengono trattati i messaggi e i vocali dei miei pazienti?</h3></summary><div><p>Si conservano sul nostro server in Francia (OVHcloud), e i vocali vengono trascritti lì. Per preparare le risposte, oggi il testo dei messaggi passa da OpenRouter a modelli di Google (Gemini) o DeepSeek che girano negli Stati Uniti: quindi esce dall'Europa. Lavoriamo per passare a un fornitore che elabora in Europa prima dell'apertura. Noi non usiamo i messaggi per addestrare modelli. L'elenco completo è nella pagina <a href="partner.html">Fornitori</a>.</p></div></details>
+<details class="voce" id="collapseFive"><summary><h3>Che cosa succede con le urgenze e le domande cliniche?</h3></summary><div><p>FidAI non dà pareri clinici e non valuta le urgenze: ha istruzioni di rimandare a te queste richieste. Può sbagliare, quindi non va usata come canale per le emergenze. Durante la prova controlla le conversazioni ogni giorno e spiega ai pazienti che per un'urgenza devono telefonare allo studio o al 112.</p></div></details>
+</section>
+<section class="gruppo"><h2>Costi e persone</h2>
+<details class="voce" id="faqCosto"><summary><h3>Quanto costa?</h3></summary><div><p>La prova è gratuita. Al lancio FidAI costerà 29 € al mese, con prezzo bloccato per i primi dieci clienti. I dettagli sono nella pagina <a href="../prezzi.html">Prezzi</a>.</p></div></details>
+<details class="voce" id="faqChi"><summary><h3>Chi ha creato FidAI?</h3></summary><div><p>FidAI è stata fondata a Torino da Luca Bertaggia, che lavora all'Università di Torino, dove usa l'intelligenza artificiale per automatizzare le attività ripetitive. FidAI nasce dalla stessa idea: ridurre il tempo dedicato alle risposte su WhatsApp, lasciando ogni decisione a chi esercita la professione. Per parlarne: <a href="https://calendar.app.google/BSCFrTZiFVUPNc6TA" target="_blank" rel="noopener">prenota una videochiamata di 15 minuti</a>.</p></div></details>
+</section>
 
-    <!-- Testata: essenziale, in monospace piccolo. Il logo resta quello di sempre. -->
-    <nav class="navbar" id="mainNavbar">
-        <div class="container">
-            <a class="navbar-brand nav-logo" href="../index.html#hero">
-                <img src="../images/logo-intero.png" alt="FidAI — torna alla home" class="navbar-logo-img" width="169" height="140">
-            </a>
-            <div class="navbar-collapse" id="navbarNavContent">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="../resources/partner.html">Fornitori</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../lista-attesa.html">Lista d'attesa</a></li>
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="../resources/faq.html">Domande frequenti</a></li>
-                </ul>
-            </div>
-            <div class="navbar-actions">
-                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambia tema chiaro o scuro">
-                    <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-                    <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
-                </button>
-                <button class="navbar-toggler" type="button" aria-controls="navbarNavContent" aria-expanded="false" aria-label="Apri il menu">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Content Page Section for FAQ -->
-    <section class="page-container">
-        <div class="container">
-            <div class="content-page-wrapper">
-                <h1 data-reveal="lines">Domande frequenti</h1>
-                <p class="page-intro-text" data-reveal="up">Che cosa fa FidAI per uno studio sanitario, che cosa non fa, quanto costa e dove passano i dati dei pazienti.</p>
-                
-                <div class="accordion mt-4 mt-md-5" id="faqAccordion" data-reveal="cascade">
-                    <details class="accordion-item" id="collapseOne">
-                        <summary><h2 class="accordion-header">FidAI risponde da sola o decido io cosa inviare?</h2></summary>
-                        <div class="accordion-body">
-                                <p>All'inizio l'assistente prepara una bozza e aspetta te: leggi, correggi se serve e invii. Se preferisci, puoi accendere le risposte automatiche, anche solo per una conversazione o in certi orari. Partono da soli i promemoria e il messaggio che chiede il consenso al paziente.</p>
-                            </div>
-                    </details>
-
-                    <details class="accordion-item" id="faqCosto">
-                        <summary><h2 class="accordion-header">Quanto costa?</h2></summary>
-                        <div class="accordion-body">
-                                <p>Durante il pilota non paghi nulla. Al lancio costerà 29 € al mese, e per i primi dieci clienti il prezzo resta bloccato. Oggi non si può ancora comprare: i dettagli sono nella pagina <a href="../prezzi.html" class="text-link">Prezzi</a>.</p>
-                            </div>
-                    </details>
-
-                    <details class="accordion-item" id="faqClienti">
-                        <summary><h2 class="accordion-header">I miei pazienti sapranno che risponde un assistente?</h2></summary>
-                        <div class="accordion-body">
-                                <p>Sì. Decidi tu quali pazienti ammettere. Al loro primo messaggio l'assistente dice che è un assistente IA e chiede di leggere l'informativa e dare il consenso. Prima del consenso l'intelligenza artificiale non legge i messaggi. Se il paziente preferisce di no, gli rispondi tu, come sempre.</p>
-                            </div>
-                    </details>
-
-                    <details class="accordion-item" id="collapseTwo">
-                        <summary><h2 class="accordion-header">Devo cambiare il mio numero di WhatsApp o usare un'app diversa?</h2></summary>
-                        <div class="accordion-body">
-                                <p>No: continui a usare il tuo numero e la tua app di sempre.</p>
-                            </div>
-                    </details>
-
-                    <details class="accordion-item" id="collapseThree">
-                        <summary><h2 class="accordion-header">Come funziona il collegamento con Google Calendar?</h2></summary>
-                        <div class="accordion-body">
-                                <p>Il collegamento avviene tramite il login sicuro e autorizzato di Google (OAuth). FidAI legge gli eventi del calendario che scegli (titolo, orario, luogo, note), per proporre orari liberi, e aggiunge, sposta o cancella gli appuntamenti. Non accede alla posta, ai contatti o ai file del tuo account Google. Puoi scollegarlo quando vuoi.</p>
-                            </div>
-                    </details>
-
-                    <details class="accordion-item" id="collapseFour">
-                        <summary><h2 class="accordion-header">Dove finiscono i messaggi e i vocali dei miei pazienti?</h2></summary>
-                        <div class="accordion-body">
-                                <p>Si conservano sul nostro server in Francia (OVHcloud), e i vocali vengono trascritti lì. Per preparare le risposte, oggi il testo dei messaggi passa da OpenRouter a modelli di Google (Gemini) o DeepSeek che girano negli Stati Uniti: quindi esce dall'Europa. Lavoriamo per passare a un fornitore che elabora in Europa prima dell'apertura. Noi non usiamo i messaggi per addestrare modelli. L'elenco completo è nella pagina <a href="partner.html" class="text-link">Fornitori</a>.</p>
-                            </div>
-                    </details>
-
-                    <details class="accordion-item" id="collapseFive">
-                        <summary><h2 class="accordion-header">E se un paziente scrive per un'urgenza o chiede un parere clinico?</h2></summary>
-                        <div class="accordion-body">
-                                <p>FidAI non dà pareri clinici e non valuta le urgenze: è istruita a passare a te queste richieste. Può sbagliare, quindi non va usata come canale per le emergenze. Durante il pilota controlla le conversazioni ogni giorno e di' ai pazienti che per un'urgenza devono telefonare a te o al 112.</p>
-                            </div>
-                    </details>
-
-                    <details class="accordion-item" id="collapseSix">
-                        <summary><h2 class="accordion-header">Supportate anche altri canali social oltre a WhatsApp?</h2></summary>
-                        <div class="accordion-body">
-                                <p>No. Oggi FidAI risponde solo su WhatsApp.</p>
-                            </div>
-                    </details>
-
-                    <details class="accordion-item" id="faqChi">
-                        <summary><h2 class="accordion-header">Chi c'è dietro FidAI?</h2></summary>
-                        <div class="accordion-body">
-                                <p>Luca Bertaggia, che l'ha fondata a Torino, e un socio tecnico. Luca lavora all'Università di Torino, dove automatizza con l'intelligenza artificiale i lavori che si ripetono a mano: FidAI nasce dalla stessa idea, togliere ai professionisti sanitari le risposte ripetitive su WhatsApp lasciando a loro l'ultima parola. Vuoi conoscerlo? <a href="https://calendar.app.google/BSCFrTZiFVUPNc6TA" target="_blank" rel="noopener" class="text-link">Prenota un quarto d'ora in videochiamata</a>.</p>
-                            </div>
-                    </details>
-                </div>
-
-                <p class="mt-5 text-center">
-                    Non hai trovato la risposta che cercavi? <a href="mailto:info@fidai.it" class="text-link">Contattaci</a>!<br>
-                    Vuoi provarla? <a href="../lista-attesa.html" class="text-link">Entra in lista d'attesa</a>: ci vuole un minuto.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer-section text-center py-5">
-        <div class="container">
-            <div class="mb-3">
-                <img src="../images/logo-nome-azienda.png" alt="FidAI" class="footer-logo-img mb-2" loading="lazy" width="376" height="140">
-                <p class="footer-tagline">La segreteria AI per studi sanitari &mdash; in costruzione, con voi.</p>
-            </div>
-            <div class="footer-legal-links mb-3">
-                <h2 class="footer-subtitle">Documentazione</h2>
-                <a href="../legal/termini-di-servizio.html" class="footer-link">Termini di Servizio</a>
-                <span class="mx-1 footer-link-separator" aria-hidden="true">|</span>
-                <a href="../legal/informativa-privacy.html" class="footer-link">Informativa sulla Privacy</a>
-                <span class="mx-1 footer-link-separator" aria-hidden="true">|</span>
-                <a href="../legal/dpa.html" class="footer-link">Trattamento dei Dati</a>
-            </div>
-            <p class="footer-copyright">
-                &copy; <span id="currentYear"></span> FidAI &mdash; progetto in fase di validazione. Tutti i diritti riservati.
-            </p>
-            <p class="footer-address">Torino, Italia &middot; <a href="mailto:info@fidai.it" class="footer-link">info@fidai.it</a></p>
-        </div>
-    </footer>
-
-    <script src="../js/script.js"></script>
+    <div class="rimando"><p>Per altre domande scrivi a <a href="mailto:info@fidai.it">info@fidai.it</a>.</p><div class="azioni"><a class="btn btn-primary" href="../lista-attesa.html">Richiedi la prova gratuita</a></div></div>
+  </div></div>
+</section>
+</main>
+<footer class="piede">
+  <div class="fascia">
+    <div>
+      <p><img class="logo-piede" src="../images/logo-intero.png" alt="fid.ai. Flessibile. Intelligente. Dinamico." width="133" height="110" loading="lazy" decoding="async"></p>
+      <p>Assistente IA per studi sanitari.</p>
+      <p>Torino, Italia. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
+      <p>&copy; <span data-anno>2026</span> FidAI, progetto in fase di prova. Tutti i diritti riservati.</p>
+    </div>
+    <nav aria-label="Altre pagine"><ul><li><a href="../lista-attesa.html">Lista d'attesa</a></li><li><a href="../questionario.html">Questionario</a></li><li><a href="../resources/partner.html">Fornitori</a></li><li><a href="../legal/termini-di-servizio.html">Termini di Servizio</a></li><li><a href="../legal/informativa-privacy.html">Informativa sulla Privacy</a></li><li><a href="../legal/dpa.html">Trattamento dei Dati</a></li></ul></nav>
+  </div>
+</footer>
+<script src="../js/config.js?v=20261224-8"></script>
+<script src="../js/sito.js?v=20261224-8"></script>
 </body>
 </html>

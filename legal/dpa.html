@@ -1,403 +1,324 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Addendum sul trattamento dei dati — FidAI</title>
-    <meta name="description" content="L'accordo fra il cliente e FidAI sul trattamento dei dati dei suoi utenti finali (art. 28 GDPR): ruoli, istruzioni, misure di sicurezza, sub-responsabili e trasferimenti fuori dall'Unione Europea.">
-    <link rel="canonical" href="https://fidai.it/legal/dpa.html">
-    <meta name="robots" content="noindex, follow">
-
-    <!-- Anteprima quando la pagina viene condivisa (WhatsApp, LinkedIn, X…).
-         Immagine fatta apposta, 1200×630: logo e titolo della home (giro 24). -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="FidAI">
-    <meta property="og:locale" content="it_IT">
-    <meta property="og:url" content="https://fidai.it/legal/dpa.html">
-    <meta property="og:title" content="Addendum sul trattamento dei dati — FidAI">
-    <meta property="og:description" content="L'accordo fra il cliente e FidAI sul trattamento dei dati dei suoi utenti finali (art. 28 GDPR): ruoli, istruzioni, misure di sicurezza, sub-responsabili e trasferimenti fuori dall'Unione Europea.">
-    <meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="FidAI — La tua segreteria AI: lavora per te, ma solo con la tua approvazione">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Addendum sul trattamento dei dati — FidAI">
-    <meta name="twitter:description" content="L'accordo fra il cliente e FidAI sul trattamento dei dati dei suoi utenti finali (art. 28 GDPR): ruoli, istruzioni, misure di sicurezza, sub-responsabili e trasferimenti fuori dall'Unione Europea.">
-    <meta name="twitter:image" content="https://fidai.it/images/anteprima-social.png">
-    <link rel="icon" href="../images/favicon.png" type="image/png">
-    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
-    <meta name="theme-color" content="#F3F0EA" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#141920" media="(prefers-color-scheme: dark)">
-
-
-    <!-- Caratteri: Sora per i titoli e JetBrains Mono per etichette, numeri e
-         comandi, ospitati qui in fonts/ e dichiarati in css/style.css: nessuna
-         richiesta a Google o ad altri. Il corpo del testo usa il carattere di sistema. -->
-    <link rel="preload" href="../fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-
-    <!-- Foglio di stile unico: nessuna libreria esterna, nessun tracker. -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Il tema si decide PRIMA del disegno, altrimenti si vede il lampo chiaro:
-         vince la scelta salvata, altrimenti la preferenza del sistema. -->
-    <script>
-      (function () {
-        try {
-          var t = localStorage.getItem('fidai:theme');
-          if (t !== 'dark' && t !== 'light') {
-            t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          }
-          document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-        /* Comparsa allo scorrimento: la classe la mette JavaScript, e solo se
-           il browser sa osservare lo scorrimento e non e' stato chiesto meno
-           movimento. Senza di essa nulla e' nascosto: la pagina si legge
-           intera anche con JavaScript spento. */
-        try {
-          if ('IntersectionObserver' in window
-              && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            document.documentElement.classList.add('rv');
-          }
-        } catch (e) { /* niente */ }
-      })();
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Addendum sul trattamento dei dati — FidAI</title>
+<meta name="description" content="L'accordo fra il cliente e FidAI sul trattamento dei dati dei suoi utenti finali (art. 28 GDPR): ruoli, istruzioni, misure di sicurezza, sub-responsabili e trasferimenti fuori dall'Unione Europea.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://fidai.it/legal/dpa.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FidAI">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://fidai.it/legal/dpa.html">
+<meta property="og:title" content="Addendum sul trattamento dei dati — FidAI">
+<meta property="og:description" content="L'accordo fra il cliente e FidAI sul trattamento dei dati dei suoi utenti finali (art. 28 GDPR): ruoli, istruzioni, misure di sicurezza, sub-responsabili e trasferimenti fuori dall'Unione Europea.">
+<meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="fid.ai. La tua segreteria IA: prepara le risposte, tu le approvi">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="theme-color" content="#f3f0ea">
+<link rel="preload" href="../fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/sito.css?v=20261224-8">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-    <!-- Testata: essenziale, in monospace piccolo. Il logo resta quello di sempre. -->
-    <nav class="navbar" id="mainNavbar">
-        <div class="container">
-            <a class="navbar-brand nav-logo" href="../index.html#hero">
-                <img src="../images/logo-intero.png" alt="FidAI — torna alla home" class="navbar-logo-img" width="169" height="140">
-            </a>
-            <div class="navbar-collapse" id="navbarNavContent">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="../resources/partner.html">Fornitori</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../lista-attesa.html">Lista d'attesa</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../resources/faq.html">Domande frequenti</a></li>
-                </ul>
-            </div>
-            <div class="navbar-actions">
-                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambia tema chiaro o scuro">
-                    <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-                    <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
-                </button>
-                <button class="navbar-toggler" type="button" aria-controls="navbarNavContent" aria-expanded="false" aria-label="Apri il menu">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Document Content Section -->
-    <section class="page-container">
-        <div class="container">
-            <article class="document-content">
-                <h1 data-reveal="lines">Addendum sul trattamento dei dati</h1>
-                <p class="document-date" data-reveal="type">Data ultimo aggiornamento: 23 Dicembre 2026</p>
-                <p class="document-hint" data-reveal="up">Accordo fra il cliente e FidAI ai sensi dell'art. 28 del GDPR. Qui sotto trovi tutti gli articoli, in ordine: tocca il titolo di un articolo per aprirlo e leggerne il testo integrale.</p>
-
-                <div class="legal-sections" data-reveal="cascade">
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-parti-data">Parti e data di efficacia</h2></summary>
-                    <div class="legal-section-body">
-                        <p>Il presente addendum sul trattamento dei dati ("addendum") è stipulato tra:</p>
-                        <p><strong>Il cliente</strong> (come definito nei <a href="termini-di-servizio.html">termini di servizio</a> di FidAI), di seguito il "titolare del trattamento" o "controller";</p>
-                        <p>e</p>
-                        <p><strong>il progetto FidAI</strong> (di seguito "FidAI", il "responsabile del trattamento" o "processor") — progetto in fase di validazione offerto da una <strong>persona fisica</strong>, non da una società: il titolare è <strong>Luca Bertaggia</strong>, a Torino (Italia). Il pilota è gratuito e non è ancora stata aperta una partita IVA: sarà indicata qui quando l'attività sarà avviata. Contatto per le comunicazioni formali: <a href="mailto:info@fidai.it">info@fidai.it</a>.</p>
-                        <p>Il titolare del trattamento e il responsabile del trattamento sono di seguito denominati congiuntamente le "parti" e singolarmente la "parte".</p>
-                        <p><strong>Data di efficacia:</strong> il presente addendum entra in vigore alla data in cui il cliente accetta i <a href="termini-di-servizio.html">termini di servizio</a> di FidAI ("contratto principale") o, se successiva, alla data in cui il cliente inizia a utilizzare i servizi che comportano il trattamento di dati personali dei suoi utenti finali.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-premesse">Premesse</h2></summary>
-                    <div class="legal-section-body">
-                        <ol type="A">
-                            <li>Il titolare del trattamento ha accettato i termini di servizio di FidAI ("contratto principale") per l'utilizzo della piattaforma di <strong>segreteria AI</strong> ("servizio principale" o "piattaforma"), che gli consente di gestire con il proprio numero WhatsApp le comunicazioni con i propri utenti finali ("interessati") e, se lo desidera, gli appuntamenti sulla propria agenda Google Calendar.</li>
-                            <li>Il cliente utilizza un proprio account e un proprio numero WhatsApp: FidAI non è un rivenditore né un Business Solution Provider di WhatsApp e non stipula alcun contratto con Meta per conto del cliente.</li>
-                            <li>Nell'ambito della fornitura del servizio principale, FidAI tratta dati personali per conto del titolare del trattamento.</li>
-                            <li>Il presente addendum ha lo scopo di garantire che tale trattamento avvenga in conformità con le leggi applicabili sulla protezione dei dati, in particolare con l'articolo 28 del Regolamento (UE) 2016/679 ("GDPR").</li>
-                            <li>Il presente addendum è parte integrante e sostanziale del contratto principale. In caso di conflitto fra le disposizioni del presente addendum e quelle del contratto principale in materia di trattamento dei dati personali, prevalgono quelle del presente addendum.</li>
-                        </ol>
-                        <p>Le parti convengono quanto segue.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-definizioni">1. Definizioni</h2></summary>
-                    <div class="legal-section-body">
-                        <p>1.1. I termini utilizzati nel presente addendum hanno il significato loro attribuito nel GDPR, salvo ove diversamente specificato. In particolare:</p>
-                        <ul>
-                            <li><strong>"Dati personali":</strong> qualsiasi informazione riguardante una persona fisica identificata o identificabile ("interessato"); si considera identificabile la persona fisica che può essere identificata, direttamente o indirettamente, con particolare riferimento a un identificativo come il nome, un numero di identificazione, dati relativi all'ubicazione, un identificativo online o a uno o più elementi caratteristici della sua identità fisica, fisiologica, genetica, psichica, economica, culturale o sociale. Ai fini del presente addendum, i dati personali sono quelli degli utenti finali del titolare del trattamento.</li>
-                            <li><strong>"Trattamento":</strong> qualsiasi operazione o insieme di operazioni, compiute con o senza l'ausilio di processi automatizzati e applicate a dati personali o insiemi di dati personali, come la raccolta, la registrazione, l'organizzazione, la strutturazione, la conservazione, l'adattamento o la modifica, l'estrazione, la consultazione, l'uso, la comunicazione mediante trasmissione, la limitazione, la cancellazione o la distruzione.</li>
-                            <li><strong>"Titolare del trattamento" (o "controller"):</strong> la persona fisica o giuridica che, singolarmente o insieme ad altri, determina le finalità e i mezzi del trattamento di dati personali; in questo caso, il cliente di FidAI.</li>
-                            <li><strong>"Responsabile del trattamento" (o "processor"):</strong> la persona fisica o giuridica che tratta dati personali per conto del titolare del trattamento; in questo caso, FidAI.</li>
-                            <li><strong>"Sub-responsabile del trattamento" (o "sub-processor"):</strong> il soggetto terzo di cui il responsabile del trattamento si avvale per specifiche attività di trattamento per conto del titolare. I sub-responsabili di FidAI sono elencati nell'<a href="#dpa-allegato2">Allegato 2</a>.</li>
-                            <li><strong>"Violazione dei dati personali" (o "data breach"):</strong> la violazione di sicurezza che comporta accidentalmente o in modo illecito la distruzione, la perdita, la modifica, la divulgazione non autorizzata o l'accesso ai dati personali trasmessi, conservati o comunque trattati.</li>
-                            <li><strong>"Leggi applicabili sulla protezione dei dati":</strong> tutte le leggi e i regolamenti applicabili in materia di protezione dei dati e riservatezza, compresi il GDPR e la normativa nazionale di attuazione.</li>
-                            <li><strong>"Misure tecniche e organizzative adeguate":</strong> le misure volte a garantire un livello di sicurezza adeguato al rischio del trattamento, come previsto dall'art. 32 del GDPR e descritte nell'<a href="#dpa-allegato1">Allegato 1</a>.</li>
-                        </ul>
-                        <p>1.2. Gli altri termini non definiti nel presente addendum hanno il significato loro attribuito nel contratto principale.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-dettagli-trattamento">2. Oggetto, durata, natura e finalità del trattamento</h2></summary>
-                    <div class="legal-section-body">
-                        <h3 id="dpa-2-1">2.1. Oggetto</h3>
-                        <p>La fornitura del servizio principale da parte di FidAI al titolare del trattamento, che comporta il trattamento dei dati personali degli interessati del titolare per consentire le comunicazioni via WhatsApp e la gestione degli appuntamenti.</p>
-                        <h3 id="dpa-2-2">2.2. Durata</h3>
-                        <p>Il trattamento dura quanto il contratto principale, salvo diversa istruzione scritta del titolare del trattamento od obblighi di conservazione imposti dalla legge.</p>
-                        <h3 id="dpa-2-3">2.3. Natura del trattamento</h3>
-                        <p>Le operazioni comprendono la ricezione, la trasmissione, la conservazione, la visualizzazione, l'organizzazione, la trascrizione dei messaggi vocali, l'elaborazione automatica necessaria a preparare le bozze di risposta e la cancellazione dei messaggi e dei relativi metadati. La trascrizione dei messaggi vocali avviene <strong>sul server europeo di FidAI</strong>: l'audio non è inviato a servizi esterni di riconoscimento vocale.</p>
-                        <h3 id="dpa-2-4">2.4. Finalità</h3>
-                        <p>Il trattamento è effettuato al solo scopo di:</p>
-                        <ol type="a">
-                            <li>eseguire le istruzioni documentate del titolare del trattamento, come specificato nel contratto principale e nel presente addendum;</li>
-                            <li>consentire al titolare del trattamento di ricevere, gestire e inviare le comunicazioni WhatsApp con i propri interessati attraverso la piattaforma;</li>
-                            <li>gestire gli appuntamenti sull'agenda del titolare, se questi ha collegato Google Calendar;</li>
-                            <li>fornire le funzioni della piattaforma attivate dal titolare del trattamento.</li>
-                        </ol>
-                        <p>FidAI <strong>non usa i dati personali degli interessati per addestrare modelli di intelligenza artificiale</strong>. Per i sub-responsabili valgono le condizioni di ciascuno, richiamate nell'Allegato 2.</p>
-                        <h3 id="dpa-2-5">2.5. Tipi di dati personali trattati</h3>
-                        <ol type="a">
-                            <li>Numeri di telefono degli interessati.</li>
-                            <li>Identificativi WhatsApp (per esempio il WhatsApp ID) e nome del profilo, se visibile.</li>
-                            <li>Contenuto dei messaggi scambiati fra il titolare del trattamento e i suoi interessati (testo, immagini, video, audio, documenti, a seconda di quanto trasmesso) e trascrizione dei messaggi vocali.</li>
-                            <li>Metadati dei messaggi: data, ora, stato di consegna, tipo di messaggio.</li>
-                            <li>Dati degli appuntamenti presenti sull'agenda collegata: titolo, data, ora, durata, luogo, note e partecipanti.</li>
-                            <li>Dati sull'adesione (opt-in) e sulla revoca (opt-out) degli interessati, se registrati tramite la piattaforma su istruzione del titolare del trattamento.</li>
-                            <li>Qualsiasi altro dato personale che il titolare del trattamento sceglie di far transitare o memorizzare sulla piattaforma in relazione alle comunicazioni con i propri interessati.</li>
-                        </ol>
-                        <p>La piattaforma è destinata a professionisti sanitari: i messaggi possono contenere <strong>dati relativi alla salute</strong> (art. 9 GDPR). L'assistente tratta i messaggi di un paziente solo dopo il suo consenso esplicito, raccolto con la pagina di consenso della piattaforma. Il titolare del trattamento resta responsabile della liceità del trattamento e ne decide finalità e mezzi.</p>
-                        <h3 id="dpa-2-6">2.6. Categorie di interessati</h3>
-                        <p>Gli interessati sono i clienti, i pazienti, i contatti di lavoro o qualsiasi altra persona fisica con cui il titolare del trattamento comunica utilizzando il servizio principale.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-obblighi-responsabile">3. Obblighi del responsabile del trattamento (FidAI)</h2></summary>
-                    <div class="legal-section-body">
-                        <p>FidAI, in qualità di responsabile del trattamento, si impegna a quanto segue.</p>
-                        <h3 id="dpa-3-1">3.1. Trattamento secondo le istruzioni</h3>
-                        <p>Trattare i dati personali esclusivamente su istruzione documentata del titolare del trattamento — istruzione che si considera fornita attraverso il contratto principale, il presente addendum, la configurazione e l'uso della piattaforma e ogni altra istruzione scritta del titolare. FidAI informa immediatamente il titolare qualora, a suo parere, un'istruzione violi il GDPR o altre disposizioni sulla protezione dei dati.</p>
-                        <h3 id="dpa-3-2">3.2. Riservatezza</h3>
-                        <p>Garantire che le persone autorizzate al trattamento — il titolare del progetto e gli eventuali collaboratori — si siano impegnate alla riservatezza o siano soggette a un adeguato obbligo legale di riservatezza. L'accesso ai dati degli interessati è limitato ai casi previsti dalla sezione 3.11.</p>
-                        <h3 id="dpa-3-3">3.3. Misure di sicurezza (art. 32 GDPR)</h3>
-                        <p>Adottare e mantenere misure tecniche e organizzative adeguate a garantire un livello di sicurezza proporzionato al rischio, tenendo conto dello stato dell'arte, dei costi di attuazione, della natura, dell'oggetto, del contesto e delle finalità del trattamento, nonché del rischio per i diritti e le libertà delle persone fisiche. Le misure sono descritte nell'<a href="#dpa-allegato1">Allegato 1 ("Misure tecniche e organizzative di sicurezza")</a>.</p>
-                        <h3 id="dpa-3-4">3.4. Ricorso a sub-responsabili (artt. 28.2 e 28.4 GDPR)</h3>
-                        <ol type="a">
-                            <li><strong>Autorizzazione generale:</strong> accettando il presente addendum, il titolare del trattamento autorizza FidAI a ricorrere a sub-responsabili per l'erogazione del servizio principale.</li>
-                            <li><strong>Elenco:</strong> FidAI mantiene aggiornato l'elenco dei sub-responsabili nell'<a href="#dpa-allegato2">Allegato 2 ("Elenco dei sub-responsabili autorizzati")</a>. Oggi sono: OVHcloud per l'hosting; OpenRouter per l'instradamento del testo verso i modelli linguistici; le società statunitensi che ospitano i modelli DeepSeek; Google per i modelli Gemini, per le notifiche, per la copia cifrata dei backup e, soltanto se il cliente collega la propria agenda, per Google Calendar.</li>
-                            <li><strong>Obblighi contrattuali:</strong> FidAI ricorre a sub-responsabili le cui condizioni scritte impongono obblighi di protezione dei dati non meno rigorosi di quelli previsti dal presente addendum.</li>
-                            <li><strong>Notifica e diritto di obiezione:</strong> FidAI informa il titolare del trattamento di ogni aggiunta o sostituzione di sub-responsabili con almeno 14 giorni di preavviso; entro lo stesso termine il titolare può opporsi. In caso di obiezione motivata e persistente, e se non è possibile una soluzione alternativa, il titolare può recedere dal contratto principale limitatamente ai servizi interessati.</li>
-                            <li><strong>Responsabilità:</strong> FidAI resta pienamente responsabile nei confronti del titolare del trattamento per l'operato dei propri sub-responsabili.</li>
-                        </ol>
-                        <h3 id="dpa-3-5">3.5. Diritti degli interessati</h3>
-                        <p>Assistere il titolare del trattamento, per quanto possibile e con misure tecniche e organizzative adeguate, nel dare seguito alle richieste degli interessati che esercitano i diritti previsti dal Capo III del GDPR.</p>
-                        <h3 id="dpa-3-6">3.6. Assistenza al titolare del trattamento (artt. 32-36 GDPR)</h3>
-                        <p>Assistere il titolare del trattamento nel rispetto degli obblighi previsti dagli articoli da 32 a 36 del GDPR: sicurezza del trattamento, notifica delle violazioni, valutazione d'impatto e consultazione preventiva.</p>
-                        <h3 id="dpa-3-7">3.7. Cancellazione o restituzione dei dati</h3>
-                        <p>Al termine della prestazione dei servizi, e su scelta del titolare del trattamento da comunicare entro 30 giorni, FidAI cancella o restituisce tutti i dati personali e cancella le copie esistenti, salvo obblighi di legge. In assenza di indicazioni, FidAI procede alla cancellazione dai sistemi attivi <strong>entro 30 giorni</strong> dalla cessazione del contratto. I dati restano ancora nelle copie di backup cifrate, che non sono utilizzate per nessun'altra finalità; quanto durano è scritto nell'Allegato 1.</p>
-                        <h3 id="dpa-3-8">3.8. Informazioni e verifiche (art. 28.3.h GDPR)</h3>
-                        <p>Mettere a disposizione del titolare del trattamento tutte le informazioni necessarie a dimostrare il rispetto degli obblighi del presente addendum e consentire e contribuire alle verifiche, su richiesta scritta, non più di una volta all'anno salvo il caso di una violazione dei dati, e a spese del titolare.</p>
-                        <h3 id="dpa-3-9">3.9. Trasferimenti fuori dallo Spazio Economico Europeo</h3>
-                        <p>I dati personali sono conservati su server situati in <strong>Francia</strong>, nell'Unione Europea. FidAI non trasferisce dati personali fuori dallo Spazio Economico Europeo senza le garanzie previste dal Capo V del GDPR. Oggi però il testo dei messaggi viene elaborato <strong>negli Stati Uniti</strong> per preparare le risposte (OpenRouter, Google e chi ospita i modelli DeepSeek); anche il Calendar, le notifiche e la copia cifrata dei backup possono comportare trasferimenti verso quel Paese. Per questi trasferimenti FidAI si avvale dell'EU-U.S. Data Privacy Framework, per i fornitori che vi aderiscono, e delle clausole contrattuali standard della Commissione Europea, come indicato nell'<a href="#dpa-allegato2">Allegato 2</a>.</p>
-                        <h3 id="dpa-3-10">3.10. Notifica delle violazioni dei dati personali</h3>
-                        <p>In caso di violazione dei dati personali, FidAI informa il titolare del trattamento <strong>senza ingiustificato ritardo e comunque entro 48 ore</strong> dal momento in cui ne è venuto a conoscenza, fornendo le informazioni ragionevolmente disponibili — natura della violazione, categorie e numero approssimativo di interessati e di dati coinvolti, probabili conseguenze, misure adottate — e collaborando agli adempimenti di notifica che spettano al titolare ai sensi degli artt. 33 e 34 del GDPR.</p>
-                        <h3 id="dpa-3-11">3.11. Accesso umano ai dati</h3>
-                        <p>Il trattamento è automatico. Il personale di FidAI non legge le conversazioni o gli appuntamenti degli interessati, salvo due casi: quando il titolare del trattamento chiede assistenza e autorizza la lettura, e quando è necessario indagare su un problema di sicurezza o adempiere a un obbligo di legge.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-obblighi-titolare">4. Obblighi del titolare del trattamento (cliente)</h2></summary>
-                    <div class="legal-section-body">
-                        <p>Il titolare del trattamento si impegna a quanto segue.</p>
-                        <h3 id="dpa-4-1">4.1. Liceità del trattamento e delle istruzioni</h3>
-                        <p>Garantire che il trattamento dei dati personali e le istruzioni impartite a FidAI siano leciti e conformi alle leggi applicabili, compresa l'esistenza di una valida base giuridica per contattare i propri interessati su WhatsApp.</p>
-                        <h3 id="dpa-4-2">4.2. Accuratezza e qualità dei dati</h3>
-                        <p>Rispondere dell'esattezza, della qualità e della liceità dei dati personali che fa transitare sulla piattaforma.</p>
-                        <h3 id="dpa-4-3">4.3. Informativa agli interessati</h3>
-                        <p>Fornire ai propri interessati le informazioni previste dagli artt. 13 e 14 del GDPR sul trattamento dei loro dati, compreso il fatto che le risposte sono preparate da un assistente automatico.</p>
-                        <h3 id="dpa-4-4">4.4. Gestione delle richieste degli interessati</h3>
-                        <p>Gestire in prima persona le richieste con cui gli interessati esercitano i propri diritti, avvalendosi dell'assistenza di FidAI prevista dalla sezione 3.5.</p>
-                        <h3 id="dpa-4-5">4.5. Notifica di requisiti specifici</h3>
-                        <p>Informare FidAI di eventuali requisiti particolari del trattamento derivanti dalla propria attività o dalla normativa di settore.</p>
-                        <h3 id="dpa-4-6">4.6. Rispetto delle condizioni dei servizi terzi</h3>
-                        <p>Rispettare le condizioni d'uso di WhatsApp nei contenuti e nel modo di scrivere alle persone e, se collega l'agenda, quelle di Google.</p>
-                        <h3 id="dpa-4-7">4.7. Risposte automatiche</h3>
-                        <p>Se attiva la modalità di risposta automatica, disattivata all'attivazione del servizio, il titolare del trattamento accetta che le risposte siano inviate in suo nome senza conferma preventiva e se ne assume la responsabilità, come previsto dalla sezione 2.2 dei <a href="termini-di-servizio.html">termini di servizio</a>.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-misure-sicurezza">5. Misure tecniche e organizzative di sicurezza</h2></summary>
-                    <div class="legal-section-body">
-                        <p>Le misure tecniche e organizzative adottate da FidAI per proteggere i dati personali sono descritte nell'<a href="#dpa-allegato1">Allegato 1</a> al presente addendum. FidAI può aggiornarle, purché il livello complessivo di sicurezza non venga ridotto.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-elenco-subprocessor">6. Elenco dei sub-responsabili autorizzati</h2></summary>
-                    <div class="legal-section-body">
-                        <p>L'elenco dei sub-responsabili autorizzati è nell'<a href="#dpa-allegato2">Allegato 2</a> al presente addendum e indica, per ciascuno, il nome, il servizio fornito, il Paese in cui il trattamento avviene prevalentemente e il meccanismo di trasferimento applicato quando il Paese è fuori dallo Spazio Economico Europeo.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-disposizioni-finali">7. Disposizioni finali</h2></summary>
-                    <div class="legal-section-body">
-                        <h3 id="dpa-7-1">7.1. Legge applicabile e foro competente</h3>
-                        <p>Il presente addendum è disciplinato dalla legge italiana. Per ogni controversia è competente in via esclusiva il Foro di Torino.</p>
-                        <h3 id="dpa-7-2">7.2. Prevalenza</h3>
-                        <p>In caso di conflitto fra il presente addendum e il contratto principale in materia di dati personali, prevale il presente addendum.</p>
-                        <h3 id="dpa-7-3">7.3. Modifiche</h3>
-                        <p>FidAI può modificare il presente addendum per adeguarlo alla normativa o ai fornitori effettivamente utilizzati. Le modifiche sostanziali sono comunicate con preavviso ragionevole; l'uso continuato dei servizi dopo l'entrata in vigore vale come accettazione.</p>
-                        <h3 id="dpa-7-4">7.4. Accordo integrale</h3>
-                        <p>Il presente addendum, i suoi allegati e il contratto principale costituiscono l'intero accordo fra le parti sul trattamento dei dati personali.</p>
-                        <h3 id="dpa-7-5">7.5. Separabilità</h3>
-                        <p>Se una clausola è invalida o inapplicabile, le altre restano efficaci e la clausola invalida è sostituita da una valida che ne rispetti il più possibile l'intento.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-allegato1">Allegato 1: misure tecniche e organizzative di sicurezza</h2></summary>
-                    <div class="legal-section-body">
-                        <p>FidAI adotta le misure descritte qui sotto per garantire un livello di sicurezza adeguato al rischio, in conformità all'art. 32 del GDPR. L'elenco descrive le misure <strong>effettivamente in atto</strong>; è aggiornato ogni volta che cambiano, e in ogni caso il livello complessivo di sicurezza non viene ridotto.</p>
-                        <h3 id="dpa-all1-a">A. Cifratura e pseudonimizzazione</h3>
-                        <ul>
-                            <li><strong>Dati in transito:</strong> tutte le comunicazioni fra il cliente e la piattaforma, e fra la piattaforma e i servizi terzi elencati nell'Allegato 2, avvengono su canali cifrati (HTTPS con TLS 1.2 o superiore), con certificati rinnovati automaticamente.</li>
-                            <li><strong>Dati a riposo:</strong> le password sono conservate solo come impronta non reversibile; i token rilasciati da Google per l'accesso all'agenda sono conservati nel database, ad accesso riservato. Le copie di backup sono <strong>cifrate</strong> prima di lasciare il server.</li>
-                            <li><strong>Pseudonimizzazione:</strong> gli indirizzi IP raccolti dai moduli del sito non sono conservati in chiaro.</li>
-                        </ul>
-                        <h3 id="dpa-all1-b">B. Riservatezza, integrità, disponibilità e resilienza</h3>
-                        <ul>
-                            <li><strong>Autenticazione:</strong> l'accesso ai sistemi di gestione e al database è protetto da credenziali personali.</li>
-                            <li><strong>Autorizzazioni:</strong> vale il principio del privilegio minimo. L'applicazione accede al database con un'utenza dedicata e non privilegiata; l'accesso ai dati personali è limitato a chi ne ha effettiva necessità; i dati di ogni professionista sono separati da quelli degli altri anche dalle regole del database.</li>
-                            <li><strong>Separazione degli ambienti:</strong> lo sviluppo e le prove avvengono su ambienti e basi di dati distinti da quelli di produzione; le prove non usano dati reali di interessati.</li>
-                            <li><strong>Integrità:</strong> le operazioni che toccano più tabelle sono eseguite in transazione; le modifiche rilevanti sono registrate nei log applicativi.</li>
-                            <li><strong>Disponibilità:</strong> la piattaforma è ospitata su infrastruttura OVHcloud e sorvegliata da controlli automatici che verificano periodicamente che il servizio risponda e riavviano i processi in caso di blocco.</li>
-                        </ul>
-                        <h3 id="dpa-all1-c">C. Ripristino della disponibilità e dell'accesso ai dati</h3>
-                        <ul>
-                            <li><strong>Backup:</strong> il backup dei dati è automatico e quotidiano, cifrato, con una <strong>copia conservata fuori dal server di produzione</strong>.</li>
-                            
-                            <li><strong>Rotazione:</strong> le copie sul server si cancellano dopo 14 giorni. La copia esterna, cifrata, oggi non ha ancora una scadenza automatica: lavoriamo per impostarla.</li>
-                        </ul>
-                        <h3 id="dpa-all1-d">D. Verifica periodica dell'efficacia delle misure</h3>
-                        <ul>
-                            <li><strong>Aggiornamenti e vulnerabilità:</strong> il sistema operativo e le librerie applicative vengono aggiornati, con priorità alle correzioni di sicurezza.</li>
-                            <li><strong>Controlli automatici sul codice:</strong> a ogni modifica del codice vengono eseguiti controlli statici e una verifica che impedisce di introdurre segreti o credenziali nel repository.</li>
-                            <li><strong>Revisione:</strong> le misure descritte in questo allegato sono riesaminate a ogni cambiamento rilevante dell'architettura o dei fornitori.</li>
-                        </ul>
-                        <h3 id="dpa-all1-e">E. Sicurezza fisica</h3>
-                        <ul>
-                            <li><strong>Data center:</strong> i server che ospitano la piattaforma si trovano nei data center di OVHcloud in <strong>Francia</strong>, nello Spazio Economico Europeo, protetti dalle misure di sicurezza fisica del fornitore (controllo degli accessi, videosorveglianza, alimentazione e raffreddamento ridondati).</li>
-                            
-                        </ul>
-                        <h3 id="dpa-all1-f">F. Sviluppo sicuro</h3>
-                        <ul>
-                            <li>Lo sviluppo segue i principi di "security by design" e "privacy by design": i dati raccolti sono limitati a quelli necessari e le funzioni che toccano dati personali nascono disattivate.</li>
-                            <li>Le modifiche al percorso critico del servizio sono introdotte dietro interruttori che le tengono inattive finché non vengono accese di proposito.</li>
-                            <li>Il codice è sottoposto a revisione, anche sugli aspetti di sicurezza, prima di essere messo in produzione.</li>
-                        </ul>
-                        <h3 id="dpa-all1-g">G. Registrazione e sorveglianza</h3>
-                        <ul>
-                            <li>Gli accessi e le operazioni rilevanti sono registrati e conservati per i tempi indicati, in linea con quanto indicato nell'<a href="informativa-privacy.html#priv-periodo-conservazione">informativa sulla privacy</a>.</li>
-                            <li>Controlli automatici sorvegliano lo stato del servizio e segnalano per posta elettronica le anomalie, comprese quelle che riguardano l'invio dei messaggi.</li>
-                        </ul>
-                        <h3 id="dpa-all1-h">H. Gestione degli incidenti</h3>
-                        <p>È in atto una procedura di gestione degli incidenti di sicurezza che prevede identificazione, contenimento, rimozione della causa, ripristino e riesame a posteriori, oltre alla notifica al titolare del trattamento prevista dalla sezione 3.10.</p>
-                        <h3 id="dpa-all1-i">I. Persone autorizzate</h3>
-                        <p>Le persone che possono accedere ai dati personali sono il titolare del progetto e gli eventuali collaboratori autorizzati, vincolati alla riservatezza e istruiti sul trattamento dei dati. L'elenco è tenuto aggiornato e rivisto quando cambia.</p>
-                        <h3 id="dpa-all1-j">J. Selezione dei sub-responsabili</h3>
-                        <p>Prima di affidare un trattamento a un nuovo sub-responsabile, FidAI ne valuta le garanzie e ne verifica le condizioni sul trattamento dei dati, che devono imporre obblighi non meno rigorosi di quelli del presente addendum.</p>
-                    </div>
-                </details>
-
-                <details class="legal-section">
-                    <summary><h2 id="dpa-allegato2">Allegato 2: elenco dei sub-responsabili autorizzati</h2></summary>
-                    <div class="legal-section-body">
-                        <p>Il titolare del trattamento autorizza FidAI a ricorrere ai seguenti sub-responsabili (sezione 3.4.b). L'elenco è aggiornato al 23 Dicembre 2026.</p>
-                        <table class="table-dpa">
-                            <caption class="visually-hidden">Sub-responsabili del trattamento autorizzati da FidAI: nome, servizio, Paese e meccanismo di trasferimento</caption>
-                            <thead>
-                                <tr>
-                                    <th scope="col">Nome del sub-responsabile</th>
-                                    <th scope="col">Servizio fornito</th>
-                                    <th scope="col">Paese di trattamento principale</th>
-                                    <th scope="col">Meccanismo di trasferimento (se fuori dal SEE)</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td data-label="Nome del sub-responsabile">OVH SAS (OVHcloud)</td>
-                                    <td data-label="Servizio fornito">Hosting e infrastruttura server</td>
-                                    <td data-label="Paese di trattamento principale">Francia (SEE)</td>
-                                    <td data-label="Meccanismo di trasferimento">Non applicabile: i dati restano nel SEE</td>
-                                </tr>
-                                <tr>
-                                    <td data-label="Nome del sub-responsabile">OpenRouter, Inc.</td>
-                                    <td data-label="Servizio fornito">Instradamento del testo dei messaggi verso i modelli linguistici (Google Gemini o DeepSeek), per la preparazione delle risposte</td>
-                                    <td data-label="Paese di trattamento principale">Stati Uniti</td>
-                                    <td data-label="Meccanismo di trasferimento">Clausole contrattuali standard; EU-U.S. Data Privacy Framework per chi vi aderisce</td>
-                                </tr>
-                                <tr>
-                                    <td data-label="Nome del sub-responsabile">Società che ospitano i modelli DeepSeek, raggiunte tramite OpenRouter (per esempio Fireworks AI, DeepInfra, Together AI)</td>
-                                    <td data-label="Servizio fornito">Esecuzione del modello linguistico che prepara le risposte</td>
-                                    <td data-label="Paese di trattamento principale">Stati Uniti</td>
-                                    <td data-label="Meccanismo di trasferimento">Quello previsto dalle condizioni di OpenRouter per i propri fornitori</td>
-                                </tr>
-                                <tr>
-                                    <td data-label="Nome del sub-responsabile">Google Ireland Limited / Google LLC</td>
-                                    <td data-label="Servizio fornito">Modelli linguistici Gemini, raggiunti tramite OpenRouter o, se questo non è disponibile, direttamente; notifiche sul telefono del cliente (Firebase); conservazione di una copia cifrata dei backup su Google Drive; Google Calendar API: lettura e scrittura degli appuntamenti sull'agenda del professionista, soltanto se il cliente la collega</td>
-                                    <td data-label="Paese di trattamento principale">Irlanda, Stati Uniti</td>
-                                    <td data-label="Meccanismo di trasferimento">Clausole contrattuali standard; EU-U.S. Data Privacy Framework per chi vi aderisce</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                        <p>La trascrizione dei messaggi vocali avviene sul server di FidAI e <strong>non coinvolge alcun sub-responsabile</strong>: non esiste un fornitore esterno di riconoscimento vocale.</p>
-                        <p>FidAI mantiene aggiornato questo elenco e informa il titolare del trattamento di ogni modifica secondo quanto previsto dalla sezione 3.4.d del presente addendum.</p>
-                    </div>
-                </details>
-
-                </div><!-- /.legal-sections -->
-
-                <hr class="document-rule">
-                <p id="contatti-dpa"><strong>Contatti FidAI:</strong><br>
-                Per qualsiasi domanda sul presente addendum puoi scrivere a <a href="mailto:info@fidai.it">info@fidai.it</a>. I documenti collegati sono i <a href="termini-di-servizio.html">termini di servizio</a> e l'<a href="informativa-privacy.html">informativa sulla privacy</a>.</p>
-
-            </article>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer-section text-center py-5">
-        <div class="container">
-            <div class="mb-3">
-                <img src="../images/logo-nome-azienda.png" alt="FidAI" class="footer-logo-img mb-2" loading="lazy" width="376" height="140">
-                <p class="footer-tagline">La segreteria AI per studi sanitari &mdash; in costruzione, con voi.</p>
-            </div>
-            <div class="footer-legal-links mb-3">
-                <h2 class="footer-subtitle">Documentazione</h2>
-                <a href="../legal/termini-di-servizio.html" class="footer-link">Termini di Servizio</a>
-                <span class="mx-1 footer-link-separator" aria-hidden="true">|</span>
-                <a href="../legal/informativa-privacy.html" class="footer-link">Informativa sulla Privacy</a>
-                <span class="mx-1 footer-link-separator" aria-hidden="true">|</span>
-                <a href="../legal/dpa.html" class="footer-link">Trattamento dei Dati</a>
-            </div>
-            <p class="footer-copyright">
-                &copy; <span id="currentYear"></span> FidAI &mdash; progetto in fase di validazione. Tutti i diritti riservati.
-            </p>
-            <p class="footer-address">Torino, Italia &middot; <a href="mailto:info@fidai.it" class="footer-link">info@fidai.it</a></p>
-        </div>
-    </footer>
-
-    <script src="../js/script.js"></script>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <div class="fascia">
+    <a class="marchio" href="../index.html"><img src="../images/logo.png" alt="FidAI, pagina iniziale" width="74" height="56"></a>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="../index.html#come">Come funziona</a></li><li><a href="../index.html#dati">Dati e privacy</a></li><li><a href="../resources/faq.html">FAQ</a></li></ul></nav>
+    <a class="btn" href="../lista-attesa.html">Prova gratuita</a>
+    <details class="menu">
+      <summary aria-label="Menu"><svg class="apri" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="chiudi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
+      <ul><li><a href="../index.html#come">Come funziona</a></li><li><a href="../index.html#dati">Dati e privacy</a></li><li><a href="../resources/faq.html">FAQ</a></li><li><a href="../lista-attesa.html">Richiedi la prova gratuita</a></li></ul>
+    </details>
+  </div>
+</header>
+<main id="contenuto">
+<section class="pagina">
+  <div class="fascia">
+    <article class="document-content">
+    <h1>Addendum sul trattamento dei dati</h1>
+    <p class="document-date">Data ultimo aggiornamento: 23 Dicembre 2026</p>
+    <p class="document-hint">Accordo fra il cliente e FidAI ai sensi dell'art. 28 del GDPR. Qui sotto trovi tutti gli articoli, in ordine: tocca il titolo di un articolo per aprirlo e leggerne il testo integrale.</p>
+    <div class="legal-sections">
+    <details class="legal-section">
+    <summary><h2 id="dpa-parti-data">Parti e data di efficacia</h2></summary>
+    <div class="legal-section-body">
+    <p>Il presente addendum sul trattamento dei dati ("addendum") è stipulato tra:</p>
+    <p><strong>Il cliente</strong> (come definito nei <a href="termini-di-servizio.html">termini di servizio</a> di FidAI), di seguito il "titolare del trattamento" o "controller";</p>
+    <p>e</p>
+    <p><strong>il progetto FidAI</strong> (di seguito "FidAI", il "responsabile del trattamento" o "processor") — progetto in fase di validazione offerto da una <strong>persona fisica</strong>, non da una società: il titolare è <strong>Luca Bertaggia</strong>, a Torino (Italia). Il pilota è gratuito e non è ancora stata aperta una partita IVA: sarà indicata qui quando l'attività sarà avviata. Contatto per le comunicazioni formali: <a href="mailto:info@fidai.it">info@fidai.it</a>.</p>
+    <p>Il titolare del trattamento e il responsabile del trattamento sono di seguito denominati congiuntamente le "parti" e singolarmente la "parte".</p>
+    <p><strong>Data di efficacia:</strong> il presente addendum entra in vigore alla data in cui il cliente accetta i <a href="termini-di-servizio.html">termini di servizio</a> di FidAI ("contratto principale") o, se successiva, alla data in cui il cliente inizia a utilizzare i servizi che comportano il trattamento di dati personali dei suoi utenti finali.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-premesse">Premesse</h2></summary>
+    <div class="legal-section-body">
+    <ol type="A">
+    <li>Il titolare del trattamento ha accettato i termini di servizio di FidAI ("contratto principale") per l'utilizzo della piattaforma di <strong>segreteria AI</strong> ("servizio principale" o "piattaforma"), che gli consente di gestire con il proprio numero WhatsApp le comunicazioni con i propri utenti finali ("interessati") e, se lo desidera, gli appuntamenti sulla propria agenda Google Calendar.</li>
+    <li>Il cliente utilizza un proprio account e un proprio numero WhatsApp: FidAI non è un rivenditore né un Business Solution Provider di WhatsApp e non stipula alcun contratto con Meta per conto del cliente.</li>
+    <li>Nell'ambito della fornitura del servizio principale, FidAI tratta dati personali per conto del titolare del trattamento.</li>
+    <li>Il presente addendum ha lo scopo di garantire che tale trattamento avvenga in conformità con le leggi applicabili sulla protezione dei dati, in particolare con l'articolo 28 del Regolamento (UE) 2016/679 ("GDPR").</li>
+    <li>Il presente addendum è parte integrante e sostanziale del contratto principale. In caso di conflitto fra le disposizioni del presente addendum e quelle del contratto principale in materia di trattamento dei dati personali, prevalgono quelle del presente addendum.</li>
+    </ol>
+    <p>Le parti convengono quanto segue.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-definizioni">1. Definizioni</h2></summary>
+    <div class="legal-section-body">
+    <p>1.1. I termini utilizzati nel presente addendum hanno il significato loro attribuito nel GDPR, salvo ove diversamente specificato. In particolare:</p>
+    <ul>
+    <li><strong>"Dati personali":</strong> qualsiasi informazione riguardante una persona fisica identificata o identificabile ("interessato"); si considera identificabile la persona fisica che può essere identificata, direttamente o indirettamente, con particolare riferimento a un identificativo come il nome, un numero di identificazione, dati relativi all'ubicazione, un identificativo online o a uno o più elementi caratteristici della sua identità fisica, fisiologica, genetica, psichica, economica, culturale o sociale. Ai fini del presente addendum, i dati personali sono quelli degli utenti finali del titolare del trattamento.</li>
+    <li><strong>"Trattamento":</strong> qualsiasi operazione o insieme di operazioni, compiute con o senza l'ausilio di processi automatizzati e applicate a dati personali o insiemi di dati personali, come la raccolta, la registrazione, l'organizzazione, la strutturazione, la conservazione, l'adattamento o la modifica, l'estrazione, la consultazione, l'uso, la comunicazione mediante trasmissione, la limitazione, la cancellazione o la distruzione.</li>
+    <li><strong>"Titolare del trattamento" (o "controller"):</strong> la persona fisica o giuridica che, singolarmente o insieme ad altri, determina le finalità e i mezzi del trattamento di dati personali; in questo caso, il cliente di FidAI.</li>
+    <li><strong>"Responsabile del trattamento" (o "processor"):</strong> la persona fisica o giuridica che tratta dati personali per conto del titolare del trattamento; in questo caso, FidAI.</li>
+    <li><strong>"Sub-responsabile del trattamento" (o "sub-processor"):</strong> il soggetto terzo di cui il responsabile del trattamento si avvale per specifiche attività di trattamento per conto del titolare. I sub-responsabili di FidAI sono elencati nell'<a href="#dpa-allegato2">Allegato 2</a>.</li>
+    <li><strong>"Violazione dei dati personali" (o "data breach"):</strong> la violazione di sicurezza che comporta accidentalmente o in modo illecito la distruzione, la perdita, la modifica, la divulgazione non autorizzata o l'accesso ai dati personali trasmessi, conservati o comunque trattati.</li>
+    <li><strong>"Leggi applicabili sulla protezione dei dati":</strong> tutte le leggi e i regolamenti applicabili in materia di protezione dei dati e riservatezza, compresi il GDPR e la normativa nazionale di attuazione.</li>
+    <li><strong>"Misure tecniche e organizzative adeguate":</strong> le misure volte a garantire un livello di sicurezza adeguato al rischio del trattamento, come previsto dall'art. 32 del GDPR e descritte nell'<a href="#dpa-allegato1">Allegato 1</a>.</li>
+    </ul>
+    <p>1.2. Gli altri termini non definiti nel presente addendum hanno il significato loro attribuito nel contratto principale.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-dettagli-trattamento">2. Oggetto, durata, natura e finalità del trattamento</h2></summary>
+    <div class="legal-section-body">
+    <h3 id="dpa-2-1">2.1. Oggetto</h3>
+    <p>La fornitura del servizio principale da parte di FidAI al titolare del trattamento, che comporta il trattamento dei dati personali degli interessati del titolare per consentire le comunicazioni via WhatsApp e la gestione degli appuntamenti.</p>
+    <h3 id="dpa-2-2">2.2. Durata</h3>
+    <p>Il trattamento dura quanto il contratto principale, salvo diversa istruzione scritta del titolare del trattamento od obblighi di conservazione imposti dalla legge.</p>
+    <h3 id="dpa-2-3">2.3. Natura del trattamento</h3>
+    <p>Le operazioni comprendono la ricezione, la trasmissione, la conservazione, la visualizzazione, l'organizzazione, la trascrizione dei messaggi vocali, l'elaborazione automatica necessaria a preparare le bozze di risposta e la cancellazione dei messaggi e dei relativi metadati. La trascrizione dei messaggi vocali avviene <strong>sul server europeo di FidAI</strong>: l'audio non è inviato a servizi esterni di riconoscimento vocale.</p>
+    <h3 id="dpa-2-4">2.4. Finalità</h3>
+    <p>Il trattamento è effettuato al solo scopo di:</p>
+    <ol type="a">
+    <li>eseguire le istruzioni documentate del titolare del trattamento, come specificato nel contratto principale e nel presente addendum;</li>
+    <li>consentire al titolare del trattamento di ricevere, gestire e inviare le comunicazioni WhatsApp con i propri interessati attraverso la piattaforma;</li>
+    <li>gestire gli appuntamenti sull'agenda del titolare, se questi ha collegato Google Calendar;</li>
+    <li>fornire le funzioni della piattaforma attivate dal titolare del trattamento.</li>
+    </ol>
+    <p>FidAI <strong>non usa i dati personali degli interessati per addestrare modelli di intelligenza artificiale</strong>. Per i sub-responsabili valgono le condizioni di ciascuno, richiamate nell'Allegato 2.</p>
+    <h3 id="dpa-2-5">2.5. Tipi di dati personali trattati</h3>
+    <ol type="a">
+    <li>Numeri di telefono degli interessati.</li>
+    <li>Identificativi WhatsApp (per esempio il WhatsApp ID) e nome del profilo, se visibile.</li>
+    <li>Contenuto dei messaggi scambiati fra il titolare del trattamento e i suoi interessati (testo, immagini, video, audio, documenti, a seconda di quanto trasmesso) e trascrizione dei messaggi vocali.</li>
+    <li>Metadati dei messaggi: data, ora, stato di consegna, tipo di messaggio.</li>
+    <li>Dati degli appuntamenti presenti sull'agenda collegata: titolo, data, ora, durata, luogo, note e partecipanti.</li>
+    <li>Dati sull'adesione (opt-in) e sulla revoca (opt-out) degli interessati, se registrati tramite la piattaforma su istruzione del titolare del trattamento.</li>
+    <li>Qualsiasi altro dato personale che il titolare del trattamento sceglie di far transitare o memorizzare sulla piattaforma in relazione alle comunicazioni con i propri interessati.</li>
+    </ol>
+    <p>La piattaforma è destinata a professionisti sanitari: i messaggi possono contenere <strong>dati relativi alla salute</strong> (art. 9 GDPR). L'assistente tratta i messaggi di un paziente solo dopo il suo consenso esplicito, raccolto con la pagina di consenso della piattaforma. Il titolare del trattamento resta responsabile della liceità del trattamento e ne decide finalità e mezzi.</p>
+    <h3 id="dpa-2-6">2.6. Categorie di interessati</h3>
+    <p>Gli interessati sono i clienti, i pazienti, i contatti di lavoro o qualsiasi altra persona fisica con cui il titolare del trattamento comunica utilizzando il servizio principale.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-obblighi-responsabile">3. Obblighi del responsabile del trattamento (FidAI)</h2></summary>
+    <div class="legal-section-body">
+    <p>FidAI, in qualità di responsabile del trattamento, si impegna a quanto segue.</p>
+    <h3 id="dpa-3-1">3.1. Trattamento secondo le istruzioni</h3>
+    <p>Trattare i dati personali esclusivamente su istruzione documentata del titolare del trattamento — istruzione che si considera fornita attraverso il contratto principale, il presente addendum, la configurazione e l'uso della piattaforma e ogni altra istruzione scritta del titolare. FidAI informa immediatamente il titolare qualora, a suo parere, un'istruzione violi il GDPR o altre disposizioni sulla protezione dei dati.</p>
+    <h3 id="dpa-3-2">3.2. Riservatezza</h3>
+    <p>Garantire che le persone autorizzate al trattamento — il titolare del progetto e gli eventuali collaboratori — si siano impegnate alla riservatezza o siano soggette a un adeguato obbligo legale di riservatezza. L'accesso ai dati degli interessati è limitato ai casi previsti dalla sezione 3.11.</p>
+    <h3 id="dpa-3-3">3.3. Misure di sicurezza (art. 32 GDPR)</h3>
+    <p>Adottare e mantenere misure tecniche e organizzative adeguate a garantire un livello di sicurezza proporzionato al rischio, tenendo conto dello stato dell'arte, dei costi di attuazione, della natura, dell'oggetto, del contesto e delle finalità del trattamento, nonché del rischio per i diritti e le libertà delle persone fisiche. Le misure sono descritte nell'<a href="#dpa-allegato1">Allegato 1 ("Misure tecniche e organizzative di sicurezza")</a>.</p>
+    <h3 id="dpa-3-4">3.4. Ricorso a sub-responsabili (artt. 28.2 e 28.4 GDPR)</h3>
+    <ol type="a">
+    <li><strong>Autorizzazione generale:</strong> accettando il presente addendum, il titolare del trattamento autorizza FidAI a ricorrere a sub-responsabili per l'erogazione del servizio principale.</li>
+    <li><strong>Elenco:</strong> FidAI mantiene aggiornato l'elenco dei sub-responsabili nell'<a href="#dpa-allegato2">Allegato 2 ("Elenco dei sub-responsabili autorizzati")</a>. Oggi sono: OVHcloud per l'hosting; OpenRouter per l'instradamento del testo verso i modelli linguistici; le società statunitensi che ospitano i modelli DeepSeek; Google per i modelli Gemini, per le notifiche, per la copia cifrata dei backup e, soltanto se il cliente collega la propria agenda, per Google Calendar.</li>
+    <li><strong>Obblighi contrattuali:</strong> FidAI ricorre a sub-responsabili le cui condizioni scritte impongono obblighi di protezione dei dati non meno rigorosi di quelli previsti dal presente addendum.</li>
+    <li><strong>Notifica e diritto di obiezione:</strong> FidAI informa il titolare del trattamento di ogni aggiunta o sostituzione di sub-responsabili con almeno 14 giorni di preavviso; entro lo stesso termine il titolare può opporsi. In caso di obiezione motivata e persistente, e se non è possibile una soluzione alternativa, il titolare può recedere dal contratto principale limitatamente ai servizi interessati.</li>
+    <li><strong>Responsabilità:</strong> FidAI resta pienamente responsabile nei confronti del titolare del trattamento per l'operato dei propri sub-responsabili.</li>
+    </ol>
+    <h3 id="dpa-3-5">3.5. Diritti degli interessati</h3>
+    <p>Assistere il titolare del trattamento, per quanto possibile e con misure tecniche e organizzative adeguate, nel dare seguito alle richieste degli interessati che esercitano i diritti previsti dal Capo III del GDPR.</p>
+    <h3 id="dpa-3-6">3.6. Assistenza al titolare del trattamento (artt. 32-36 GDPR)</h3>
+    <p>Assistere il titolare del trattamento nel rispetto degli obblighi previsti dagli articoli da 32 a 36 del GDPR: sicurezza del trattamento, notifica delle violazioni, valutazione d'impatto e consultazione preventiva.</p>
+    <h3 id="dpa-3-7">3.7. Cancellazione o restituzione dei dati</h3>
+    <p>Al termine della prestazione dei servizi, e su scelta del titolare del trattamento da comunicare entro 30 giorni, FidAI cancella o restituisce tutti i dati personali e cancella le copie esistenti, salvo obblighi di legge. In assenza di indicazioni, FidAI procede alla cancellazione dai sistemi attivi <strong>entro 30 giorni</strong> dalla cessazione del contratto. I dati restano ancora nelle copie di backup cifrate, che non sono utilizzate per nessun'altra finalità; quanto durano è scritto nell'Allegato 1.</p>
+    <h3 id="dpa-3-8">3.8. Informazioni e verifiche (art. 28.3.h GDPR)</h3>
+    <p>Mettere a disposizione del titolare del trattamento tutte le informazioni necessarie a dimostrare il rispetto degli obblighi del presente addendum e consentire e contribuire alle verifiche, su richiesta scritta, non più di una volta all'anno salvo il caso di una violazione dei dati, e a spese del titolare.</p>
+    <h3 id="dpa-3-9">3.9. Trasferimenti fuori dallo Spazio Economico Europeo</h3>
+    <p>I dati personali sono conservati su server situati in <strong>Francia</strong>, nell'Unione Europea. FidAI non trasferisce dati personali fuori dallo Spazio Economico Europeo senza le garanzie previste dal Capo V del GDPR. Oggi però il testo dei messaggi viene elaborato <strong>negli Stati Uniti</strong> per preparare le risposte (OpenRouter, Google e chi ospita i modelli DeepSeek); anche il Calendar, le notifiche e la copia cifrata dei backup possono comportare trasferimenti verso quel Paese. Per questi trasferimenti FidAI si avvale dell'EU-U.S. Data Privacy Framework, per i fornitori che vi aderiscono, e delle clausole contrattuali standard della Commissione Europea, come indicato nell'<a href="#dpa-allegato2">Allegato 2</a>.</p>
+    <h3 id="dpa-3-10">3.10. Notifica delle violazioni dei dati personali</h3>
+    <p>In caso di violazione dei dati personali, FidAI informa il titolare del trattamento <strong>senza ingiustificato ritardo e comunque entro 48 ore</strong> dal momento in cui ne è venuto a conoscenza, fornendo le informazioni ragionevolmente disponibili — natura della violazione, categorie e numero approssimativo di interessati e di dati coinvolti, probabili conseguenze, misure adottate — e collaborando agli adempimenti di notifica che spettano al titolare ai sensi degli artt. 33 e 34 del GDPR.</p>
+    <h3 id="dpa-3-11">3.11. Accesso umano ai dati</h3>
+    <p>Il trattamento è automatico. Il personale di FidAI non legge le conversazioni o gli appuntamenti degli interessati, salvo due casi: quando il titolare del trattamento chiede assistenza e autorizza la lettura, e quando è necessario indagare su un problema di sicurezza o adempiere a un obbligo di legge.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-obblighi-titolare">4. Obblighi del titolare del trattamento (cliente)</h2></summary>
+    <div class="legal-section-body">
+    <p>Il titolare del trattamento si impegna a quanto segue.</p>
+    <h3 id="dpa-4-1">4.1. Liceità del trattamento e delle istruzioni</h3>
+    <p>Garantire che il trattamento dei dati personali e le istruzioni impartite a FidAI siano leciti e conformi alle leggi applicabili, compresa l'esistenza di una valida base giuridica per contattare i propri interessati su WhatsApp.</p>
+    <h3 id="dpa-4-2">4.2. Accuratezza e qualità dei dati</h3>
+    <p>Rispondere dell'esattezza, della qualità e della liceità dei dati personali che fa transitare sulla piattaforma.</p>
+    <h3 id="dpa-4-3">4.3. Informativa agli interessati</h3>
+    <p>Fornire ai propri interessati le informazioni previste dagli artt. 13 e 14 del GDPR sul trattamento dei loro dati, compreso il fatto che le risposte sono preparate da un assistente automatico.</p>
+    <h3 id="dpa-4-4">4.4. Gestione delle richieste degli interessati</h3>
+    <p>Gestire in prima persona le richieste con cui gli interessati esercitano i propri diritti, avvalendosi dell'assistenza di FidAI prevista dalla sezione 3.5.</p>
+    <h3 id="dpa-4-5">4.5. Notifica di requisiti specifici</h3>
+    <p>Informare FidAI di eventuali requisiti particolari del trattamento derivanti dalla propria attività o dalla normativa di settore.</p>
+    <h3 id="dpa-4-6">4.6. Rispetto delle condizioni dei servizi terzi</h3>
+    <p>Rispettare le condizioni d'uso di WhatsApp nei contenuti e nel modo di scrivere alle persone e, se collega l'agenda, quelle di Google.</p>
+    <h3 id="dpa-4-7">4.7. Risposte automatiche</h3>
+    <p>Se attiva la modalità di risposta automatica, disattivata all'attivazione del servizio, il titolare del trattamento accetta che le risposte siano inviate in suo nome senza conferma preventiva e se ne assume la responsabilità, come previsto dalla sezione 2.2 dei <a href="termini-di-servizio.html">termini di servizio</a>.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-misure-sicurezza">5. Misure tecniche e organizzative di sicurezza</h2></summary>
+    <div class="legal-section-body">
+    <p>Le misure tecniche e organizzative adottate da FidAI per proteggere i dati personali sono descritte nell'<a href="#dpa-allegato1">Allegato 1</a> al presente addendum. FidAI può aggiornarle, purché il livello complessivo di sicurezza non venga ridotto.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-elenco-subprocessor">6. Elenco dei sub-responsabili autorizzati</h2></summary>
+    <div class="legal-section-body">
+    <p>L'elenco dei sub-responsabili autorizzati è nell'<a href="#dpa-allegato2">Allegato 2</a> al presente addendum e indica, per ciascuno, il nome, il servizio fornito, il Paese in cui il trattamento avviene prevalentemente e il meccanismo di trasferimento applicato quando il Paese è fuori dallo Spazio Economico Europeo.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-disposizioni-finali">7. Disposizioni finali</h2></summary>
+    <div class="legal-section-body">
+    <h3 id="dpa-7-1">7.1. Legge applicabile e foro competente</h3>
+    <p>Il presente addendum è disciplinato dalla legge italiana. Per ogni controversia è competente in via esclusiva il Foro di Torino.</p>
+    <h3 id="dpa-7-2">7.2. Prevalenza</h3>
+    <p>In caso di conflitto fra il presente addendum e il contratto principale in materia di dati personali, prevale il presente addendum.</p>
+    <h3 id="dpa-7-3">7.3. Modifiche</h3>
+    <p>FidAI può modificare il presente addendum per adeguarlo alla normativa o ai fornitori effettivamente utilizzati. Le modifiche sostanziali sono comunicate con preavviso ragionevole; l'uso continuato dei servizi dopo l'entrata in vigore vale come accettazione.</p>
+    <h3 id="dpa-7-4">7.4. Accordo integrale</h3>
+    <p>Il presente addendum, i suoi allegati e il contratto principale costituiscono l'intero accordo fra le parti sul trattamento dei dati personali.</p>
+    <h3 id="dpa-7-5">7.5. Separabilità</h3>
+    <p>Se una clausola è invalida o inapplicabile, le altre restano efficaci e la clausola invalida è sostituita da una valida che ne rispetti il più possibile l'intento.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-allegato1">Allegato 1: misure tecniche e organizzative di sicurezza</h2></summary>
+    <div class="legal-section-body">
+    <p>FidAI adotta le misure descritte qui sotto per garantire un livello di sicurezza adeguato al rischio, in conformità all'art. 32 del GDPR. L'elenco descrive le misure <strong>effettivamente in atto</strong>; è aggiornato ogni volta che cambiano, e in ogni caso il livello complessivo di sicurezza non viene ridotto.</p>
+    <h3 id="dpa-all1-a">A. Cifratura e pseudonimizzazione</h3>
+    <ul>
+    <li><strong>Dati in transito:</strong> tutte le comunicazioni fra il cliente e la piattaforma, e fra la piattaforma e i servizi terzi elencati nell'Allegato 2, avvengono su canali cifrati (HTTPS con TLS 1.2 o superiore), con certificati rinnovati automaticamente.</li>
+    <li><strong>Dati a riposo:</strong> le password sono conservate solo come impronta non reversibile; i token rilasciati da Google per l'accesso all'agenda sono conservati nel database, ad accesso riservato. Le copie di backup sono <strong>cifrate</strong> prima di lasciare il server.</li>
+    <li><strong>Pseudonimizzazione:</strong> gli indirizzi IP raccolti dai moduli del sito non sono conservati in chiaro.</li>
+    </ul>
+    <h3 id="dpa-all1-b">B. Riservatezza, integrità, disponibilità e resilienza</h3>
+    <ul>
+    <li><strong>Autenticazione:</strong> l'accesso ai sistemi di gestione e al database è protetto da credenziali personali.</li>
+    <li><strong>Autorizzazioni:</strong> vale il principio del privilegio minimo. L'applicazione accede al database con un'utenza dedicata e non privilegiata; l'accesso ai dati personali è limitato a chi ne ha effettiva necessità; i dati di ogni professionista sono separati da quelli degli altri anche dalle regole del database.</li>
+    <li><strong>Separazione degli ambienti:</strong> lo sviluppo e le prove avvengono su ambienti e basi di dati distinti da quelli di produzione; le prove non usano dati reali di interessati.</li>
+    <li><strong>Integrità:</strong> le operazioni che toccano più tabelle sono eseguite in transazione; le modifiche rilevanti sono registrate nei log applicativi.</li>
+    <li><strong>Disponibilità:</strong> la piattaforma è ospitata su infrastruttura OVHcloud e sorvegliata da controlli automatici che verificano periodicamente che il servizio risponda e riavviano i processi in caso di blocco.</li>
+    </ul>
+    <h3 id="dpa-all1-c">C. Ripristino della disponibilità e dell'accesso ai dati</h3>
+    <ul>
+    <li><strong>Backup:</strong> il backup dei dati è automatico e quotidiano, cifrato, con una <strong>copia conservata fuori dal server di produzione</strong>.</li>
+    <li><strong>Rotazione:</strong> le copie sul server si cancellano dopo 14 giorni. La copia esterna, cifrata, oggi non ha ancora una scadenza automatica: lavoriamo per impostarla.</li>
+    </ul>
+    <h3 id="dpa-all1-d">D. Verifica periodica dell'efficacia delle misure</h3>
+    <ul>
+    <li><strong>Aggiornamenti e vulnerabilità:</strong> il sistema operativo e le librerie applicative vengono aggiornati, con priorità alle correzioni di sicurezza.</li>
+    <li><strong>Controlli automatici sul codice:</strong> a ogni modifica del codice vengono eseguiti controlli statici e una verifica che impedisce di introdurre segreti o credenziali nel repository.</li>
+    <li><strong>Revisione:</strong> le misure descritte in questo allegato sono riesaminate a ogni cambiamento rilevante dell'architettura o dei fornitori.</li>
+    </ul>
+    <h3 id="dpa-all1-e">E. Sicurezza fisica</h3>
+    <ul>
+    <li><strong>Data center:</strong> i server che ospitano la piattaforma si trovano nei data center di OVHcloud in <strong>Francia</strong>, nello Spazio Economico Europeo, protetti dalle misure di sicurezza fisica del fornitore (controllo degli accessi, videosorveglianza, alimentazione e raffreddamento ridondati).</li>
+    </ul>
+    <h3 id="dpa-all1-f">F. Sviluppo sicuro</h3>
+    <ul>
+    <li>Lo sviluppo segue i principi di "security by design" e "privacy by design": i dati raccolti sono limitati a quelli necessari e le funzioni che toccano dati personali nascono disattivate.</li>
+    <li>Le modifiche al percorso critico del servizio sono introdotte dietro interruttori che le tengono inattive finché non vengono accese di proposito.</li>
+    <li>Il codice è sottoposto a revisione, anche sugli aspetti di sicurezza, prima di essere messo in produzione.</li>
+    </ul>
+    <h3 id="dpa-all1-g">G. Registrazione e sorveglianza</h3>
+    <ul>
+    <li>Gli accessi e le operazioni rilevanti sono registrati e conservati per i tempi indicati, in linea con quanto indicato nell'<a href="informativa-privacy.html#priv-periodo-conservazione">informativa sulla privacy</a>.</li>
+    <li>Controlli automatici sorvegliano lo stato del servizio e segnalano per posta elettronica le anomalie, comprese quelle che riguardano l'invio dei messaggi.</li>
+    </ul>
+    <h3 id="dpa-all1-h">H. Gestione degli incidenti</h3>
+    <p>È in atto una procedura di gestione degli incidenti di sicurezza che prevede identificazione, contenimento, rimozione della causa, ripristino e riesame a posteriori, oltre alla notifica al titolare del trattamento prevista dalla sezione 3.10.</p>
+    <h3 id="dpa-all1-i">I. Persone autorizzate</h3>
+    <p>Le persone che possono accedere ai dati personali sono il titolare del progetto e gli eventuali collaboratori autorizzati, vincolati alla riservatezza e istruiti sul trattamento dei dati. L'elenco è tenuto aggiornato e rivisto quando cambia.</p>
+    <h3 id="dpa-all1-j">J. Selezione dei sub-responsabili</h3>
+    <p>Prima di affidare un trattamento a un nuovo sub-responsabile, FidAI ne valuta le garanzie e ne verifica le condizioni sul trattamento dei dati, che devono imporre obblighi non meno rigorosi di quelli del presente addendum.</p>
+    </div>
+    </details>
+    <details class="legal-section">
+    <summary><h2 id="dpa-allegato2">Allegato 2: elenco dei sub-responsabili autorizzati</h2></summary>
+    <div class="legal-section-body">
+    <p>Il titolare del trattamento autorizza FidAI a ricorrere ai seguenti sub-responsabili (sezione 3.4.b). L'elenco è aggiornato al 23 Dicembre 2026.</p>
+    <table class="table-dpa">
+    <caption class="visually-hidden">Sub-responsabili del trattamento autorizzati da FidAI: nome, servizio, Paese e meccanismo di trasferimento</caption>
+    <thead>
+    <tr>
+    <th scope="col">Nome del sub-responsabile</th>
+    <th scope="col">Servizio fornito</th>
+    <th scope="col">Paese di trattamento principale</th>
+    <th scope="col">Meccanismo di trasferimento (se fuori dal SEE)</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td data-label="Nome del sub-responsabile">OVH SAS (OVHcloud)</td>
+    <td data-label="Servizio fornito">Hosting e infrastruttura server</td>
+    <td data-label="Paese di trattamento principale">Francia (SEE)</td>
+    <td data-label="Meccanismo di trasferimento">Non applicabile: i dati restano nel SEE</td>
+    </tr>
+    <tr>
+    <td data-label="Nome del sub-responsabile">OpenRouter, Inc.</td>
+    <td data-label="Servizio fornito">Instradamento del testo dei messaggi verso i modelli linguistici (Google Gemini o DeepSeek), per la preparazione delle risposte</td>
+    <td data-label="Paese di trattamento principale">Stati Uniti</td>
+    <td data-label="Meccanismo di trasferimento">Clausole contrattuali standard; EU-U.S. Data Privacy Framework per chi vi aderisce</td>
+    </tr>
+    <tr>
+    <td data-label="Nome del sub-responsabile">Società che ospitano i modelli DeepSeek, raggiunte tramite OpenRouter (per esempio Fireworks AI, DeepInfra, Together AI)</td>
+    <td data-label="Servizio fornito">Esecuzione del modello linguistico che prepara le risposte</td>
+    <td data-label="Paese di trattamento principale">Stati Uniti</td>
+    <td data-label="Meccanismo di trasferimento">Quello previsto dalle condizioni di OpenRouter per i propri fornitori</td>
+    </tr>
+    <tr>
+    <td data-label="Nome del sub-responsabile">Google Ireland Limited / Google LLC</td>
+    <td data-label="Servizio fornito">Modelli linguistici Gemini, raggiunti tramite OpenRouter o, se questo non è disponibile, direttamente; notifiche sul telefono del cliente (Firebase); conservazione di una copia cifrata dei backup su Google Drive; Google Calendar API: lettura e scrittura degli appuntamenti sull'agenda del professionista, soltanto se il cliente la collega</td>
+    <td data-label="Paese di trattamento principale">Irlanda, Stati Uniti</td>
+    <td data-label="Meccanismo di trasferimento">Clausole contrattuali standard; EU-U.S. Data Privacy Framework per chi vi aderisce</td>
+    </tr>
+    </tbody>
+    </table>
+    <p>La trascrizione dei messaggi vocali avviene sul server di FidAI e <strong>non coinvolge alcun sub-responsabile</strong>: non esiste un fornitore esterno di riconoscimento vocale.</p>
+    <p>FidAI mantiene aggiornato questo elenco e informa il titolare del trattamento di ogni modifica secondo quanto previsto dalla sezione 3.4.d del presente addendum.</p>
+    </div>
+    </details>
+    </div>
+    <hr class="document-rule">
+    <p id="contatti-dpa"><strong>Contatti FidAI:</strong><br>
+    Per qualsiasi domanda sul presente addendum puoi scrivere a <a href="mailto:info@fidai.it">info@fidai.it</a>. I documenti collegati sono i <a href="termini-di-servizio.html">termini di servizio</a> e l'<a href="informativa-privacy.html">informativa sulla privacy</a>.</p>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="piede">
+  <div class="fascia">
+    <div>
+      <p><img class="logo-piede" src="../images/logo-intero.png" alt="fid.ai. Flessibile. Intelligente. Dinamico." width="133" height="110" loading="lazy" decoding="async"></p>
+      <p>Assistente IA per studi sanitari.</p>
+      <p>Torino, Italia. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
+      <p>&copy; <span data-anno>2026</span> FidAI, progetto in fase di prova. Tutti i diritti riservati.</p>
+    </div>
+    <nav aria-label="Altre pagine"><ul><li><a href="../lista-attesa.html">Lista d'attesa</a></li><li><a href="../questionario.html">Questionario</a></li><li><a href="../resources/partner.html">Fornitori</a></li><li><a href="../legal/termini-di-servizio.html">Termini di Servizio</a></li><li><a href="../legal/informativa-privacy.html">Informativa sulla Privacy</a></li><li><a href="../legal/dpa.html">Trattamento dei Dati</a></li></ul></nav>
+  </div>
+</footer>
+<script src="../js/config.js?v=20261224-8"></script>
+<script src="../js/sito.js?v=20261224-8"></script>
 </body>
 </html>

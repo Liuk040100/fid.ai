@@ -1,100 +1,69 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grazie — FidAI</title>
-    <meta name="description" content="La tua risposta è arrivata. Ti scriviamo quando ci sarà qualcosa di concreto da raccontarti o da farti provare.">
-    <link rel="canonical" href="https://fidai.it/thankyou.html">
-    <meta name="robots" content="noindex">
-
-    <!-- Anteprima quando la pagina viene condivisa (WhatsApp, LinkedIn, X…).
-         Immagine fatta apposta, 1200×630: logo e titolo della home (giro 24). -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="FidAI">
-    <meta property="og:locale" content="it_IT">
-    <meta property="og:url" content="https://fidai.it/thankyou.html">
-    <meta property="og:title" content="Grazie — FidAI">
-    <meta property="og:description" content="La tua risposta è arrivata. Ti scriviamo quando ci sarà qualcosa di concreto da raccontarti o da farti provare.">
-    <meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="FidAI — La tua segreteria AI: lavora per te, ma solo con la tua approvazione">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Grazie — FidAI">
-    <meta name="twitter:description" content="La tua risposta è arrivata. Ti scriviamo quando ci sarà qualcosa di concreto da raccontarti o da farti provare.">
-    <meta name="twitter:image" content="https://fidai.it/images/anteprima-social.png">
-    <link rel="icon" href="images/favicon.png" type="image/png">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-    <meta name="theme-color" content="#F3F0EA" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#141920" media="(prefers-color-scheme: dark)">
-    <!-- Caratteri: Sora per i titoli e JetBrains Mono per etichette, numeri e
-         comandi, ospitati qui in fonts/ e dichiarati in css/style.css: nessuna
-         richiesta a Google o ad altri. Il corpo del testo usa il carattere di sistema. -->
-    <link rel="preload" href="fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-
-    <!-- Foglio di stile unico: nessuna libreria esterna, nessun tracker. -->
-    <link rel="stylesheet" href="css/style.css">
-
-    <!-- Il tema si decide PRIMA del disegno, altrimenti si vede il lampo chiaro:
-         vince la scelta salvata, altrimenti la preferenza del sistema. -->
-    <script>
-      (function () {
-        try {
-          var t = localStorage.getItem('fidai:theme');
-          if (t !== 'dark' && t !== 'light') {
-            t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          }
-          document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-        /* Comparsa allo scorrimento: la classe la mette JavaScript, e solo se
-           il browser sa osservare lo scorrimento e non e' stato chiesto meno
-           movimento. Senza di essa nulla e' nascosto: la pagina si legge
-           intera anche con JavaScript spento. */
-        try {
-          if ('IntersectionObserver' in window
-              && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            document.documentElement.classList.add('rv');
-          }
-        } catch (e) { /* niente */ }
-      })();
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grazie — FidAI</title>
+<meta name="description" content="Abbiamo ricevuto le tue risposte. Ti scriveremo quando potrai provare FidAI.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://fidai.it/thankyou.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FidAI">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://fidai.it/thankyou.html">
+<meta property="og:title" content="Grazie — FidAI">
+<meta property="og:description" content="Abbiamo ricevuto le tue risposte. Ti scriveremo quando potrai provare FidAI.">
+<meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="fid.ai. La tua segreteria IA: prepara le risposte, tu le approvi">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#f3f0ea">
+<link rel="preload" href="fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/sito.css?v=20261224-8">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="thankyou-page">
-    <div class="thankyou-card">
-        <div class="thankyou-mark" aria-hidden="true">&check;</div>
-        <h1 data-reveal="lines">Grazie: ci hai dato una mano vera.</h1>
-        <p>
-            Abbiamo ricevuto quello che ci hai mandato. Se ci hai lasciato un indirizzo email ti
-            scriviamo noi: quando ci sarà qualcosa di concreto da raccontarti o da farti provare. Nessuna newsletter, nessun messaggio promozionale.
-        </p>
-        <p class="text-muted fs-sm">
-            Vuoi aggiungere qualcosa o cancellare quello che ci hai scritto?
-            Basta una riga a <a href="mailto:info@fidai.it" class="text-link">info@fidai.it</a>.
-        </p>
-        <div class="thankyou-next">
-            <p class="thankyou-next-lead">Hai un quarto d'ora? Raccontaci come lavori: è la conversazione che ci aiuta di più.</p>
-            <div class="hero-actions">
-                <a class="btn btn-primary" href="https://calendar.app.google/BSCFrTZiFVUPNc6TA" target="_blank" rel="noopener" data-booking-link>Prenota l'intervista</a>
-                <a class="btn btn-outline-secondary" href="lista-attesa.html" data-solo-questionario>Entra in lista d'attesa</a>
-            </div>
-        </div>
-        <a href="index.html" class="text-link thankyou-home">Torna alla home</a>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <div class="fascia">
+    <a class="marchio" href="index.html"><img src="images/logo.png" alt="FidAI, pagina iniziale" width="74" height="56"></a>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">Dati e privacy</a></li><li><a href="resources/faq.html">FAQ</a></li></ul></nav>
+    
+    <details class="menu">
+      <summary aria-label="Menu"><svg class="apri" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="chiudi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
+      <ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">Dati e privacy</a></li><li><a href="resources/faq.html">FAQ</a></li><li><a href="lista-attesa.html">Richiedi la prova gratuita</a></li></ul>
+    </details>
+  </div>
+</header>
+<main id="contenuto">
+<section class="pagina">
+  <div class="fascia"><div class="esito">
+    <svg class="segno" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#1f6b4a"/><path d="M21 37.5l10 10 21-23" fill="none" stroke="#fcfaf6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h1>Invio completato. Grazie.</h1>
+    <p class="guida">Se hai lasciato un indirizzo email, ti scriveremo quando potrai provare FidAI. Non inviamo newsletter né messaggi promozionali.</p>
+    <p>Se preferisci parlarne a voce, puoi prenotare una videochiamata di 15 minuti.</p>
+    <div class="azioni"><a class="btn btn-primary" href="https://calendar.app.google/BSCFrTZiFVUPNc6TA" target="_blank" rel="noopener" data-booking-link>Prenota una videochiamata</a><a class="btn" href="lista-attesa.html" data-solo-questionario>Richiedi la prova gratuita</a></div>
+    <p class="sommesso">Per aggiungere informazioni o chiedere la cancellazione dei dati inviati, scrivi a <a href="mailto:info@fidai.it">info@fidai.it</a>.</p>
+  </div></div>
+</section>
+<script>if(!/[?&]da=questionario(&|$)/.test(location.search))document.querySelector('[data-solo-questionario]').remove()</script>
+</main>
+<footer class="piede">
+  <div class="fascia">
+    <div>
+      <p><img class="logo-piede" src="images/logo-intero.png" alt="fid.ai. Flessibile. Intelligente. Dinamico." width="133" height="110" loading="lazy" decoding="async"></p>
+      <p>Assistente IA per studi sanitari.</p>
+      <p>Torino, Italia. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
+      <p>&copy; <span data-anno>2026</span> FidAI, progetto in fase di prova. Tutti i diritti riservati.</p>
     </div>
-
-    <!-- Chi arriva dal questionario (thankyou.html?da=questionario, lo mette js/forms.js)
-         vede anche l'invito alla lista d'attesa; chi si e' appena iscritto no.
-         Senza JavaScript restano visibili tutti e due. Il link dell'intervista e' lo
-         stesso di js/config.js (BOOKING_URL): se cambia li', va cambiato anche qui. -->
-    <script>
-      (function () {
-        if (!/[?&]da=questionario(&|$)/.test(window.location.search)) {
-          var el = document.querySelector('[data-solo-questionario]');
-          if (el) el.parentNode.removeChild(el);
-        }
-      })();
-    </script>
+    <nav aria-label="Altre pagine"><ul><li><a href="lista-attesa.html">Lista d'attesa</a></li><li><a href="questionario.html">Questionario</a></li><li><a href="resources/partner.html">Fornitori</a></li><li><a href="legal/termini-di-servizio.html">Termini di Servizio</a></li><li><a href="legal/informativa-privacy.html">Informativa sulla Privacy</a></li><li><a href="legal/dpa.html">Trattamento dei Dati</a></li></ul></nav>
+  </div>
+</footer>
+<script src="js/config.js?v=20261224-8"></script>
+<script src="js/sito.js?v=20261224-8"></script>
 </body>
 </html>

@@ -1,196 +1,84 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fornitori — FidAI</title>
-    <meta name="description" content="I fornitori di FidAI: OVHcloud per il server in Francia, OpenRouter, Google e DeepSeek per le risposte, Google per calendario, notifiche e copie cifrate.">
-    <link rel="canonical" href="https://fidai.it/resources/partner.html">
-
-    <!-- Anteprima quando la pagina viene condivisa (WhatsApp, LinkedIn, X…).
-         Immagine fatta apposta, 1200×630: logo e titolo della home (giro 24). -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="FidAI">
-    <meta property="og:locale" content="it_IT">
-    <meta property="og:url" content="https://fidai.it/resources/partner.html">
-    <meta property="og:title" content="Fornitori — FidAI">
-    <meta property="og:description" content="I fornitori di FidAI: OVHcloud per il server in Francia, OpenRouter, Google e DeepSeek per le risposte, Google per calendario, notifiche e copie cifrate.">
-    <meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="FidAI — La tua segreteria AI: lavora per te, ma solo con la tua approvazione">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Fornitori — FidAI">
-    <meta name="twitter:description" content="I fornitori di FidAI: OVHcloud per il server in Francia, OpenRouter, Google e DeepSeek per le risposte, Google per calendario, notifiche e copie cifrate.">
-    <meta name="twitter:image" content="https://fidai.it/images/anteprima-social.png">
-    <link rel="icon" href="../images/favicon.png" type="image/png">
-    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
-    <meta name="theme-color" content="#F3F0EA" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#141920" media="(prefers-color-scheme: dark)">
-
-
-
-    <!-- Caratteri: Sora per i titoli e JetBrains Mono per etichette, numeri e
-         comandi, ospitati qui in fonts/ e dichiarati in css/style.css: nessuna
-         richiesta a Google o ad altri. Il corpo del testo usa il carattere di sistema. -->
-    <link rel="preload" href="../fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-
-    <!-- Foglio di stile unico: nessuna libreria esterna, nessun tracker. -->
-    <link rel="stylesheet" href="../css/style.css">
-
-    <!-- Il tema si decide PRIMA del disegno, altrimenti si vede il lampo chiaro:
-         vince la scelta salvata, altrimenti la preferenza del sistema. -->
-    <script>
-      (function () {
-        try {
-          var t = localStorage.getItem('fidai:theme');
-          if (t !== 'dark' && t !== 'light') {
-            t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          }
-          document.documentElement.setAttribute('data-theme', t);
-        } catch (e) {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-        /* Comparsa allo scorrimento: la classe la mette JavaScript, e solo se
-           il browser sa osservare lo scorrimento e non e' stato chiesto meno
-           movimento. Senza di essa nulla e' nascosto: la pagina si legge
-           intera anche con JavaScript spento. */
-        try {
-          if ('IntersectionObserver' in window
-              && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            document.documentElement.classList.add('rv');
-          }
-        } catch (e) { /* niente */ }
-      })();
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fornitori — FidAI</title>
+<meta name="description" content="I fornitori di FidAI: OVHcloud per il server in Francia, OpenRouter, Google e DeepSeek per le risposte, Google per calendario, notifiche e copie cifrate.">
+<link rel="canonical" href="https://fidai.it/resources/partner.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FidAI">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://fidai.it/resources/partner.html">
+<meta property="og:title" content="Fornitori — FidAI">
+<meta property="og:description" content="I fornitori di FidAI: OVHcloud per il server in Francia, OpenRouter, Google e DeepSeek per le risposte, Google per calendario, notifiche e copie cifrate.">
+<meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="fid.ai. La tua segreteria IA: prepara le risposte, tu le approvi">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="theme-color" content="#f3f0ea">
+<link rel="preload" href="../fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/sito.css?v=20261224-8">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-    <!-- Testata: essenziale, in monospace piccolo. Il logo resta quello di sempre. -->
-    <nav class="navbar" id="mainNavbar">
-        <div class="container">
-            <a class="navbar-brand nav-logo" href="../index.html#hero">
-                <img src="../images/logo-intero.png" alt="FidAI — torna alla home" class="navbar-logo-img" width="169" height="140">
-            </a>
-            <div class="navbar-collapse" id="navbarNavContent">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="../resources/partner.html">Fornitori</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../lista-attesa.html">Lista d'attesa</a></li>
-                    <li class="nav-item"><a class="nav-link" href="../resources/faq.html">Domande frequenti</a></li>
-                </ul>
-            </div>
-            <div class="navbar-actions">
-                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambia tema chiaro o scuro">
-                    <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-                    <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
-                </button>
-                <button class="navbar-toggler" type="button" aria-controls="navbarNavContent" aria-expanded="false" aria-label="Apri il menu">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-                </button>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Content Page Section -->
-    <section class="page-container">
-        <div class="container">
-            <div class="content-page-wrapper">
-                <h1 data-reveal="lines">I nostri fornitori</h1>
-                <p class="page-intro-text" data-reveal="up">Ecco chi sono oggi, durante il pilota, e che cosa fanno con i dati. Alcuni sono negli Stati Uniti: lavoriamo per passare, per le risposte, a un fornitore che elabora in Europa.</p>
-
-                <div class="row gy-4 mt-md-5 mt-4 align-items-start" data-reveal="cascade">
-                    <!-- Card OVHcloud -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="partner-card">
-                            <h2 class="partner-card-title">OVHcloud</h2>
-                            <p class="partner-card-subtitle">Server e infrastruttura cloud in Europa (Francia)</p>
-                            <p class="partner-card-description">I server di FidAI sono in Francia, presso un'azienda europea: è lì che i dati vengono conservati.</p>
-                            <details class="partner-details" id="partnerDetailsOvh">
-                                <summary class="partner-toggle"><span>Come lavora</span> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-                                <ul class="partner-card-list">
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <div class="fascia">
+    <a class="marchio" href="../index.html"><img src="../images/logo.png" alt="FidAI, pagina iniziale" width="74" height="56"></a>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="../index.html#come">Come funziona</a></li><li><a href="../index.html#dati">Dati e privacy</a></li><li><a href="../resources/faq.html">FAQ</a></li></ul></nav>
+    <a class="btn" href="../lista-attesa.html">Prova gratuita</a>
+    <details class="menu">
+      <summary aria-label="Menu"><svg class="apri" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="chiudi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
+      <ul><li><a href="../index.html#come">Come funziona</a></li><li><a href="../index.html#dati">Dati e privacy</a></li><li><a href="../resources/faq.html">FAQ</a></li><li><a href="../lista-attesa.html">Richiedi la prova gratuita</a></li></ul>
+    </details>
+  </div>
+</header>
+<main id="contenuto">
+<section class="pagina">
+  <div class="fascia">
+    <h1>I nostri fornitori</h1>
+    <p class="guida">L'elenco dei fornitori attuali e dei dati che trattano. Alcuni sono negli Stati Uniti: per le risposte stiamo lavorando al passaggio a un fornitore che elabora i dati in Europa.</p>
+    <div class="fornitori"><article class="fornitore" id="partnerDetailsOvh"><div><h2>OVHcloud</h2><p class="dove">Francia</p></div><div><h3>Server e infrastruttura cloud in Europa (Francia)</h3><p>I server di FidAI sono in Francia, presso un'azienda europea: è lì che i dati vengono conservati.</p><ul>
                                     <li><strong>Data center in Francia:</strong> i server fisici che eseguono FidAI si trovano in territorio europeo, non fuori dal SEE.</li>
                                     <li><strong>Anche i vocali restano lì:</strong> li trascriviamo sul server, senza servizi esterni.</li>
                                     <li><strong>Copie di sicurezza:</strong> ogni giorno, cifrate.</li>
-                                </ul>
-                            </details>
-                        </div>
-                    </div>
-
-                    <!-- Card OpenRouter: dal 09/09/2026 il testo dei messaggi passa da qui
-                         verso i modelli Google Gemini (stessa frase dell'informativa dell'app,
-                         backend/assets/notices/). -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="partner-card">
-                            <h2 class="partner-card-title">OpenRouter</h2>
-                            <p class="partner-card-subtitle">Porta il testo dei messaggi ai modelli che scrivono le risposte</p>
-                            <p class="partner-card-description">Per preparare una bozza, il testo passa da OpenRouter (Stati Uniti), che lo consegna a un modello di intelligenza artificiale: Gemini di Google oppure DeepSeek, ospitato da società statunitensi (per esempio Fireworks AI, DeepInfra, Together AI), non sui server di DeepSeek in Cina.</p>
-                            <details class="partner-details" id="partnerDetailsOpenrouter">
-                                <summary class="partner-toggle"><span>Come lavora</span> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-                                <ul class="partner-card-list">
+                                </ul></div></article>
+<article class="fornitore" id="partnerDetailsOpenrouter"><div><h2>OpenRouter</h2><p class="dove">Stati Uniti</p></div><div><h3>Porta il testo dei messaggi ai modelli che scrivono le risposte</h3><p>Per preparare una bozza, il testo passa da OpenRouter (Stati Uniti), che lo consegna a un modello di intelligenza artificiale: Gemini di Google oppure DeepSeek, ospitato da società statunitensi (per esempio Fireworks AI, DeepInfra, Together AI), non sui server di DeepSeek in Cina.</p><ul>
                                     <li><strong>Che cosa riceve:</strong> il messaggio, la parte recente della conversazione e le informazioni dello studio che servono a rispondere.</li>
                                     <li><strong>Addestramento:</strong> noi non usiamo le conversazioni per addestrare modelli. Per i fornitori valgono le loro condizioni.</li>
                                     <li><strong>Fuori dall'Europa:</strong> il testo viene elaborato negli Stati Uniti. Il trasferimento si basa sulle Clausole Contrattuali Standard della Commissione europea e, per chi vi aderisce, sul Data Privacy Framework.</li>
-                                </ul>
-                                <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener noreferrer" class="text-link d-block mt-3 fw-bold">
-                                    Privacy Policy di OpenRouter <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
-                                </a>
-                            </details>
-                        </div>
-                    </div>
-
-                    <!-- Card Google -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="partner-card">
-                            <h2 class="partner-card-title">Google</h2>
-                            <p class="partner-card-subtitle">Modelli Gemini, calendario, notifiche e copie di sicurezza</p>
-                            <p class="partner-card-description">Fornisce i modelli Gemini, collega la tua agenda Google Calendar se lo autorizzi, consegna le notifiche sul tuo telefono e custodisce una copia cifrata dei nostri backup.</p>
-                            <details class="partner-details" id="partnerDetailsGoogle">
-                                <summary class="partner-toggle"><span>Come lavora</span> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-                                <ul class="partner-card-list">
+                                </ul><a class="link" href="https://openrouter.ai/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy di OpenRouter</a></div></article>
+<article class="fornitore" id="partnerDetailsGoogle"><div><h2>Google</h2><p class="dove">Modelli Gemini: Stati Uniti</p></div><div><h3>Modelli Gemini, calendario, notifiche e copie di sicurezza</h3><p>Fornisce i modelli Gemini, collega la tua agenda Google Calendar se lo autorizzi, consegna le notifiche sul tuo telefono e custodisce una copia cifrata dei nostri backup.</p><ul>
                                     <li><strong>Gemini, anche come riserva:</strong> se OpenRouter non risponde, il testo può andare direttamente ai modelli Gemini di Google, negli Stati Uniti.</li>
                                     <li><strong>Accesso autorizzato da te:</strong> il collegamento avviene con il login sicuro di Google (OAuth); puoi revocarlo quando vuoi dal tuo account Google.</li>
                                     <li><strong>Solo l'agenda:</strong> FidAI accede al calendario che scegli tu, non ad altri servizi Google.</li>
                                     <li><strong>Uso limitato ai dati necessari:</strong> rispettiamo i requisiti "Limited Use" di Google sui dati letti dalle sue API.</li>
                                     <li><strong>Notifiche:</strong> passano da Google Firebase e possono riportare il nome di chi ti ha scritto.</li>
                                     <li><strong>Copie di sicurezza cifrate:</strong> una copia dei backup è conservata su Google Drive, cifrata prima di lasciare il server.</li>
-                                </ul>
-                                <a href="../legal/informativa-privacy.html#priv-google-calendar" class="text-link d-block mt-3 fw-bold">
-                                    Cosa vede, e cosa non fa, FidAI con i dati del calendario
-                                </a>
-                            </details>
-                        </div>
-                    </div>
-                </div>
-
-                <p class="mt-5 text-center">
-                    I messaggi viaggiano su WhatsApp (Meta), come tutti quelli che ricevi già. Quando cambia un fornitore, aggiorniamo questa pagina.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer-section text-center py-5">
-        <div class="container">
-            <div class="mb-3">
-                <img src="../images/logo-nome-azienda.png" alt="FidAI" class="footer-logo-img mb-2" loading="lazy" width="376" height="140">
-                <p class="footer-tagline">La segreteria AI per studi sanitari &mdash; in costruzione, con voi.</p>
-            </div>
-            <div class="footer-legal-links mb-3">
-                <h2 class="footer-subtitle">Documentazione</h2>
-                <a href="../legal/termini-di-servizio.html" class="footer-link">Termini di Servizio</a>
-                <span class="mx-1 footer-link-separator" aria-hidden="true">|</span>
-                <a href="../legal/informativa-privacy.html" class="footer-link">Informativa sulla Privacy</a>
-                <span class="mx-1 footer-link-separator" aria-hidden="true">|</span>
-                <a href="../legal/dpa.html" class="footer-link">Trattamento dei Dati</a>
-            </div>
-            <p class="footer-copyright">
-                &copy; <span id="currentYear"></span> FidAI &mdash; progetto in fase di validazione. Tutti i diritti riservati.
-            </p>
-            <p class="footer-address">Torino, Italia &middot; <a href="mailto:info@fidai.it" class="footer-link">info@fidai.it</a></p>
-        </div>
-    </footer>
-
-    <script src="../js/script.js"></script>
+                                </ul><a class="link" href="../legal/informativa-privacy.html#priv-google-calendar">Cosa vede, e cosa non fa, FidAI con i dati del calendario</a></div></article>
+</div>
+    <p>I messaggi viaggiano su WhatsApp (Meta), come tutti quelli che ricevi già. Quando cambia un fornitore, aggiorniamo questa pagina.</p>
+    <div class="rimando"><div class="azioni"><a class="btn btn-primary" href="../lista-attesa.html">Richiedi la prova gratuita</a></div></div>
+  </div>
+</section>
+</main>
+<footer class="piede">
+  <div class="fascia">
+    <div>
+      <p><img class="logo-piede" src="../images/logo-intero.png" alt="fid.ai. Flessibile. Intelligente. Dinamico." width="133" height="110" loading="lazy" decoding="async"></p>
+      <p>Assistente IA per studi sanitari.</p>
+      <p>Torino, Italia. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
+      <p>&copy; <span data-anno>2026</span> FidAI, progetto in fase di prova. Tutti i diritti riservati.</p>
+    </div>
+    <nav aria-label="Altre pagine"><ul><li><a href="../lista-attesa.html">Lista d'attesa</a></li><li><a href="../questionario.html">Questionario</a></li><li><a href="../resources/partner.html">Fornitori</a></li><li><a href="../legal/termini-di-servizio.html">Termini di Servizio</a></li><li><a href="../legal/informativa-privacy.html">Informativa sulla Privacy</a></li><li><a href="../legal/dpa.html">Trattamento dei Dati</a></li></ul></nav>
+  </div>
+</footer>
+<script src="../js/config.js?v=20261224-8"></script>
+<script src="../js/sito.js?v=20261224-8"></script>
 </body>
 </html>
