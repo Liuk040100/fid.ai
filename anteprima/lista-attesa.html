@@ -3,39 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lista d'attesa del pilota — FidAI</title>
-<meta name="description" content="Per professionisti sanitari. Un minuto, senza impegno: nome, email e professione. Ti scriviamo quando c'è un posto vero nel pilota gratuito di FidAI.">
+<title>Richiedi la prova gratuita — FidAI</title>
+<meta name="description" content="Per chi esercita una professione sanitaria: lascia nome, email e professione e ti scriviamo quando si libera un posto nella prova gratuita di FidAI.">
 <meta name="robots" content="noindex" data-definitivo="https://fidai.it/lista-attesa.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FidAI">
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://fidai.it/lista-attesa.html">
-<meta property="og:title" content="Lista d'attesa del pilota — FidAI">
-<meta property="og:description" content="Per professionisti sanitari. Un minuto, senza impegno: nome, email e professione. Ti scriviamo quando c'è un posto vero nel pilota gratuito di FidAI.">
+<meta property="og:title" content="Richiedi la prova gratuita — FidAI">
+<meta property="og:description" content="Per chi esercita una professione sanitaria: lascia nome, email e professione e ti scriviamo quando si libera un posto nella prova gratuita di FidAI.">
 <meta property="og:image" content="https://fidai.it/images/anteprima-social.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="FidAI. La tua segreteria AI: prepara le risposte, tu le approvi">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="alternate icon" href="images/favicon.png" type="image/png">
+<link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <meta name="theme-color" content="#f3f0ea">
 <link rel="preload" href="fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/sito.css?v=20261224-2">
+<link rel="stylesheet" href="css/sito.css?v=20261224-3">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
 <header class="testata">
   <div class="fascia">
-    <a class="marchio" href="index.html"><img src="images/logo-riga.svg" alt="FidAI, pagina iniziale" width="93" height="30"></a>
-    <nav class="voci" aria-label="Principale"><ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">I tuoi dati</a></li><li><a href="resources/faq.html">Domande frequenti</a></li></ul></nav>
+    <a class="marchio" href="index.html"><img src="images/logo.png" alt="FidAI, pagina iniziale" width="74" height="56"></a>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">Dati e privacy</a></li><li><a href="resources/faq.html">Domande frequenti</a></li></ul></nav>
     
     <details class="menu">
       <summary aria-label="Menu"><svg class="apri" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="chiudi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
-      <ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">I tuoi dati</a></li><li><a href="resources/faq.html">Domande frequenti</a></li><li><a href="lista-attesa.html" aria-current="page">Lista d'attesa del pilota</a></li></ul>
+      <ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">Dati e privacy</a></li><li><a href="resources/faq.html">Domande frequenti</a></li><li><a href="lista-attesa.html" aria-current="page">Richiedi la prova gratuita</a></li></ul>
     </details>
   </div>
 </header>
@@ -43,9 +42,9 @@
 <section class="pagina">
   <div class="fascia modulo-pagina">
     <div>
-      <h1>Entra nel pilota gratuito</h1>
-      <p class="guida">Per professionisti sanitari. È gratuito e senza impegno: ci serve solo il modo di ricontattarti.</p>
-      <p class="guida">Ti scriviamo una volta sola, quando c'è posto, e solo per questo.</p>
+      <h1>Richiedi la prova gratuita</h1>
+      <p class="guida">La prova è riservata a chi esercita una professione sanitaria. Lascia i tuoi contatti: ti scriviamo quando si libera un posto.</p>
+      <p class="guida">Usiamo questi dati solo per contattarti in merito alla prova.</p>
     </div>
     <div class="modulo">
       <form id="waitlistForm" class="site-form" novalidate>
@@ -60,21 +59,21 @@
                     <div class="form-row">
                         <label class="field-label" for="wlPhone">Telefono <span>(facoltativo)</span></label>
                         <input type="tel" id="wlPhone" name="phone" autocomplete="tel">
-                        <span class="field-hint">Lo usiamo solo se preferisci essere ricontattato su WhatsApp.</span>
+                        <span class="field-hint">Da indicare solo se preferisci una risposta su WhatsApp.</span>
                     </div>
                     <div class="form-row">
                         <label class="field-label" for="wlCategory">Qual è la tua professione?</label>
                         <select id="wlCategory" name="category" required>
                             <option value="" selected disabled>Scegli una voce…</option>
-                            <option>Fisioterapista</option>
-                            <option>Psicologo / psicoterapeuta</option>
-                            <option>Nutrizionista / dietista</option>
-                            <option>Dentista / igienista dentale</option>
-                            <option>Medico</option>
-                            <option>Osteopata</option>
-                            <option>Logopedista</option>
-                            <option>Ostetrica / infermiere</option>
-                            <option>Podologo</option>
+                            <option value="Fisioterapista">Fisioterapia</option>
+                            <option value="Psicologo / psicoterapeuta">Psicologia o psicoterapia</option>
+                            <option value="Nutrizionista / dietista">Nutrizione o dietistica</option>
+                            <option value="Dentista / igienista dentale">Odontoiatria o igiene dentale</option>
+                            <option value="Medico">Medicina</option>
+                            <option value="Osteopata">Osteopatia</option>
+                            <option value="Logopedista">Logopedia</option>
+                            <option value="Ostetrica / infermiere">Ostetricia o infermieristica</option>
+                            <option value="Podologo">Podologia</option>
                             <option>Altra professione sanitaria</option>
                         </select>
                     </div>
@@ -89,7 +88,7 @@
                             e acconsento a essere ricontattato per il test di FidAI.
                         </label>
                     </div>
-                    <button type="submit" class="btn btn-primary">Entra in lista d'attesa</button>
+                    <button type="submit" class="btn btn-primary">Invia la richiesta</button>
                     <div class="form-feedback" id="waitlistFeedback" role="status" aria-live="polite"></div>
                 </form>
     </div>
@@ -99,15 +98,16 @@
 <footer class="piede">
   <div class="fascia">
     <div>
-      <p>La segreteria AI per studi sanitari, in costruzione con voi.</p>
+      <p><img class="logo-piede" src="images/logo-intero.png" alt="fid.ai. Flessibile. Intelligente. Dinamico." width="133" height="110" loading="lazy" decoding="async"></p>
+      <p>Assistente IA per studi sanitari.</p>
       <p>Torino, Italia. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
-      <p>&copy; <span data-anno>2026</span> FidAI, progetto in fase di validazione. Tutti i diritti riservati.</p>
+      <p>&copy; <span data-anno>2026</span> FidAI, progetto in fase di prova. Tutti i diritti riservati.</p>
     </div>
     <nav aria-label="Altre pagine"><ul><li><a href="lista-attesa.html">Lista d'attesa</a></li><li><a href="questionario.html">Questionario</a></li><li><a href="resources/partner.html">Fornitori</a></li><li><a href="legal/termini-di-servizio.html">Termini di Servizio</a></li><li><a href="legal/informativa-privacy.html">Informativa sulla Privacy</a></li><li><a href="legal/dpa.html">Trattamento dei Dati</a></li></ul></nav>
   </div>
 </footer>
-<script src="js/config.js?v=20261224-2"></script>
-<script src="js/forms.js?v=20261224-2"></script>
-<script src="js/sito.js?v=20261224-2"></script>
+<script src="js/config.js?v=20261224-3"></script>
+<script src="js/forms.js?v=20261224-3"></script>
+<script src="js/sito.js?v=20261224-3"></script>
 </body>
 </html>
