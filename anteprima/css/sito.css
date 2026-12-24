@@ -122,7 +122,7 @@ a:hover { color: var(--blu-scuro); text-decoration-thickness: 2px; }
 .segnato strong { display: block; }
 .preparata.inviata + .segnato { border-color: var(--verde); background: var(--verde-tenue); }
 .tua { align-self: flex-end; width: 94%; padding: 14px; border: 2px solid var(--inchiostro); border-radius: 16px 4px 16px 16px; }
-.tua strong { display: block; margin-bottom: 4px; }
+.tua strong { display: block; margin-bottom: 4px; text-wrap: balance; }
 
 /* Come funziona: tre passaggi e il telefono che li segue */
 .sezione { padding-block: var(--aria); }
@@ -351,7 +351,7 @@ details.voce:last-of-type, details.legal-section:last-of-type { border-bottom: 1
 @media (min-width: 620px) {
   .prova { padding: 24px; }
   .modulo { padding: 36px; }
-  .prezzi, .patti { grid-template-columns: 1fr 1fr; }
+  .prezzi { grid-template-columns: 1fr 1fr; }
   .persona { grid-template-columns: 112px 1fr; gap: 32px; }
   .site-form .btn { width: auto; justify-self: start; }
   .q-nav { justify-content: space-between; }
@@ -369,8 +369,10 @@ details.voce:last-of-type, details.legal-section:last-of-type { border-bottom: 1
   .caso:not(.attivo) { display: flex; visibility: hidden; }
   .gesto { grid-template-columns: minmax(0, 1fr) 320px; gap: 80px; align-items: center; }
   .passo-ora { display: none; }
-  .patti { gap: 72px; }
-  .patti dl > div { grid-template-columns: 8.25rem minmax(0, 1fr); }
+  .patti { gap: 64px; }
+  .patti dl { display: grid; grid-template-columns: 1fr 1fr; column-gap: 72px; }
+  .patti dl > div { grid-template-columns: 8.25rem minmax(0, 1fr); align-content: start; }
+  .patti dl > div:nth-last-child(2) { border-bottom: 1px solid var(--riga); }
   .tappe { grid-template-columns: repeat(3, 1fr); }
   .tappe li { padding: 40px 32px 0 0; }
   .tappe li::before { left: 0; right: 0; top: 7px; bottom: auto; border-left: 0; border-top: 2px solid var(--carta); }
