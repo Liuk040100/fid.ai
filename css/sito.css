@@ -373,6 +373,7 @@ details.voce:last-of-type, details.legal-section:last-of-type { border-bottom: 1
   .patti dl { display: grid; grid-template-columns: 1fr 1fr; column-gap: 72px; }
   .patti dl > div { grid-template-columns: 8.25rem minmax(0, 1fr); align-content: start; }
   .patti dl > div:nth-last-child(2) { border-bottom: 1px solid var(--riga); }
+  .dati .tappe + .guida { margin-top: 48px; }
   .tappe { grid-template-columns: repeat(3, 1fr); }
   .tappe li { padding: 40px 32px 0 0; }
   .tappe li::before { left: 0; right: 0; top: 7px; bottom: auto; border-left: 0; border-top: 2px solid var(--carta); }
