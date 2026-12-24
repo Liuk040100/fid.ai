@@ -10,8 +10,9 @@
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<meta name="theme-color" content="#ffffff">
-<link rel="preload" href="fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#f3f0ea">
+<link rel="preload" href="fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/sito.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -20,7 +21,12 @@
 <header class="testata">
   <div class="fascia">
     <a class="marchio" href="index.html"><img src="images/logo-riga.svg" alt="FidAI, pagina iniziale" width="93" height="30"></a>
-    <nav aria-label="Principale"><ul class="voci"><li class="larga"><a href="index.html#chi">Chi sono</a></li><li><a href="resources/faq.html">Domande</a></li><li><a href="prezzi.html">Prezzi</a></li></ul></nav>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">I tuoi dati</a></li><li><a href="resources/faq.html">Domande frequenti</a></li></ul></nav>
+    <a class="btn" href="lista-attesa.html">Entra nel pilota</a>
+    <details class="menu">
+      <summary aria-label="Menu"><svg class="apri" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="chiudi" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
+      <ul><li><a href="index.html#come">Come funziona</a></li><li><a href="index.html#dati">I tuoi dati</a></li><li><a href="resources/faq.html">Domande frequenti</a></li><li><a href="lista-attesa.html">Lista d'attesa del pilota</a></li></ul>
+    </details>
   </div>
 </header>
 <main id="contenuto">
@@ -35,7 +41,8 @@
 <footer class="piede">
   <div class="fascia">
     <div>
-      <p>FidAI, Torino. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
+      <p>La segreteria AI per studi sanitari, in costruzione con voi.</p>
+      <p>Torino, Italia. <a href="mailto:info@fidai.it">info@fidai.it</a></p>
       <p>&copy; <span data-anno>2026</span> FidAI, progetto in fase di validazione. Tutti i diritti riservati.</p>
     </div>
     <nav aria-label="Altre pagine"><ul><li><a href="lista-attesa.html">Lista d'attesa</a></li><li><a href="questionario.html">Questionario</a></li><li><a href="resources/partner.html">Fornitori</a></li><li><a href="legal/termini-di-servizio.html">Termini di Servizio</a></li><li><a href="legal/informativa-privacy.html">Informativa sulla Privacy</a></li><li><a href="legal/dpa.html">Trattamento dei Dati</a></li></ul></nav>
